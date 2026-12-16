@@ -20,7 +20,7 @@
   * [Nano Banana 2](treker-zaprosy/foto/nano-banana-2.md)
   * [Nano Banana Pro](treker-zaprosy/foto/nano-banana-pro.md)
   * [Midjourney](treker-zaprosy/foto/midjourney.md)
-  * [GPT Image 2.5](treker-zaprosy/foto/gpt-image-2.5.md)
+  * [GPT Image 2.6](treker-zaprosy/foto/gpt-image-2.5.md)
   * [FLUX.2 Flex](treker-zaprosy/foto/flux.2-flex.md)
   * [FLUX.2 Max](treker-zaprosy/foto/flux.2-max.md)
   * [FLUX.2 Pro](treker-zaprosy/foto/flux.2-pro.md)
