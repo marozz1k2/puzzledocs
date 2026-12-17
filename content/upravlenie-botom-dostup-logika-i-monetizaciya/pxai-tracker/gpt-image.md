@@ -1,7 +1,15 @@
-# GPT Image
+# GPT Image 2.6
 
-Для нового запроса используйте `model: gpt_image`. Отдельная старая инструкция GPT Image 1.5 не нужна.
+Для генерации и редактирования фотографий используйте `gpt_image`. Базовая цена — 80 AI за изображение.
 
-[Открыть актуальную инструкцию](https://docs.pxsto.re/tracker/treker-zaprosy/photo/gpt-image).
+В действии PuzzleBot «Отправить запрос» добавьте к полям `bot`, `token` и `user` следующие строки.
 
-[Общий порядок настройки трекера](https://docs.pxsto.re/tracker).
+| Ключ | Значение |
+| --- | --- |
+| `model` | `gpt_image` |
+| `prompt` | Чашка кофе у окна в утреннем свете |
+| `aspect_ratio` | `9:16` |
+
+Чтобы отредактировать фотографию, добавьте `images` со ссылкой или ID файла. Формат кадра задаётся в `aspect_ratio`, тип файла — в `output_format`.
+
+[Все параметры и пример запроса](https://docs.pxsto.re/tracker/treker-zaprosy/foto/gpt-image-2.5)

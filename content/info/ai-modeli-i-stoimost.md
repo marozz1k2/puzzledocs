@@ -1,452 +1,218 @@
 # Модели и стоимость
 
-Одна единица баланса 💠 равна **0,20 рубля**. Все ставки в единицах баланса — **целые числа**. Для голоса и аудио минимальная ставка — **💠 5 (~1 руб)** за минуту или запрос согласно выбранной модели; итоговое списание округляется вверх до целой единицы. Бесплатная модель отмечена нулевой ценой. Рублёвая оценка в скобках относится к той же единице расчёта: запросу, секунде, минуте или блоку озвучивания до 3000 символов.
+Для обычного диалога выберите **GPT-5.4 Nano** (`gpt_free`, 0 AI). Для платной GPT используйте **GPT Последняя версия** (`gpt_last`, 50 AI). Старый ключ `gpt_5` ведёт к этой же модели. Для создания и редактирования изображений выберите [GPT Image 2.6](https://docs.pxsto.re/tracker/treker-zaprosy/foto/gpt-image-2.5) (`gpt_image`, 80 AI).
 
-| Задача          | Инструкция трекера                                                                            |
-| --------------- | --------------------------------------------------------------------------------------------- |
-| Текст           | [Текстовые модели](https://docs.pxsto.re/tracker/treker-zaprosy/text)                         |
-| Изображения     | [Изображения](https://docs.pxsto.re/tracker/treker-zaprosy/photo)                             |
-| Видео           | [Видео](https://docs.pxsto.re/tracker/treker-zaprosy/video)                                   |
-| Текст из аудио  | [Расшифровка аудио](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) |
-| Аудио из текста | [Озвучивание текста](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog)       |
-| Музыка          | [Музыка](https://docs.pxsto.re/tracker/treker-zaprosy/music)                                  |
+Ниже приведены базовые цены на 17 декабря 2026 года. Одна единица AI равна 0,20 ₽. Стоимость зависит от тарифа, параметров и выбранной операции. Для видео со ставкой за секунду умножьте ставку на длительность ролика. Для озвучивания каждые начатые 3000 символов оплачиваются отдельно.
 
-Каталог сверен с рабочей средой **27 октября 2026 года**. Показаны действующие ставки; окончательная цена видна перед запуском в Студии. Дорогие и подтверждённо недоступные варианты исключены. Диапазон означает разные активные варианты одной модели. Для текста действует предел 120 AI за запрос; Luna Pro, Sol Pro и Terra Pro сняты.
-
-Для видео важна единица: за секунду или за генерацию. Veo 3.1 использует 1080p, 8 секунд; Extend — Fast. Для озвучивания блок равен 3000 символов; длинный текст оплачивается несколькими блоками. Ручные ставки видео могут превышать 50 AI/сек.
+[Текстовые модели](#tekstovye-modeli) · [Изображения](#izobrazheniya) · [Видео](#video) · [Озвучивание текста](#ozvuchivanie-teksta) · [Распознавание речи](#raspoznavanie-rechi) · [Обработка и создание аудио](#obrabotka-i-sozdanie-audio) · [Музыка](#muzyka)
 
 ## Текстовые модели
 
-Активных вариантов: 270.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/tekstovye-modeli)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [AionLabs: Aion-2.0](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [AionLabs: Aion-3.0](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 54/запрос (~10,8 руб) |
-| [AionLabs: Aion-3.0-Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 13/запрос (~2,6 руб) |
-| [AionLabs: Aion-RP 1.0 (8B)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Amazon: Nova 2 Lite](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 24/запрос (~4,8 руб) |
-| [Amazon: Nova Lite 1.0](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Amazon: Nova Micro 1.0](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Amazon: Nova Pro 1.0](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Anthropic Claude Haiku Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [Anthropic Claude Sonnet Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 45/запрос (~9 руб) |
-| [Anthropic: Claude Haiku 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [Anthropic: Claude Sonnet 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 105/запрос (~21 руб) |
-| [Anthropic: Claude Sonnet 4.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 105/запрос (~21 руб) |
-| [Anthropic: Claude Sonnet 5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 40/запрос (~8 руб) |
-| [Body Builder (beta)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [ByteDance Seed: Seed 1.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 19/запрос (~3,8 руб) |
-| [ByteDance Seed: Seed 1.6 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [ByteDance Seed: Seed-2.0-Lite](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 19/запрос (~3,8 руб) |
-| [ByteDance Seed: Seed-2.0-Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 3/запрос (~0,6 руб) |
-| [ByteDance: UI-TARS 7B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Claude 4.5 Haiku](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [Claude Fable 5.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 120/запрос (~24 руб) |
-| [Claude Haiku 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [Claude Haiku 5.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [Claude Opus 4.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 75/запрос (~15 руб) |
-| [Claude Opus 4.7](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 75/запрос (~15 руб) |
-| [Claude Opus 4.8](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 75/запрос (~15 руб) |
-| [Claude Opus 5.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 55/запрос (~11 руб) |
-| [Claude Sonnet 4.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 45/запрос (~9 руб) |
-| [Claude Sonnet 5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 45/запрос (~9 руб) |
-| [Claude Sonnet 5.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 55/запрос (~11 руб) |
-| [Cohere: Command A](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 44/запрос (~8,8 руб) |
-| [Cohere: Command R (08-2024)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Cohere: Command R+ (08-2024)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 44/запрос (~8,8 руб) |
-| [Cohere: Command R7B (12-2024)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Cohere: North Mini Code (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Composer 2.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Composer 2.5 Fast](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [DeepSeek V3.2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [DeepSeek V4.1 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [DeepSeek: DeepSeek V3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [DeepSeek: DeepSeek V3 0324](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [DeepSeek: DeepSeek V3.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [DeepSeek: DeepSeek V3.1 Terminus](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [DeepSeek: DeepSeek V3.2 Exp](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [DeepSeek: DeepSeek V4 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [DeepSeek: DeepSeek V4 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [DeepSeek: R1 0528](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 23/запрос (~4,6 руб) |
-| [Free Models Router](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Fusion](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Gemini 2.5 Flash Lite](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Gemini 2.5 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 50/запрос (~10 руб) |
-| [Gemini 3.1 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 60/запрос (~12 руб) |
-| [Gemini 3.5 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 50/запрос (~10 руб) |
-| [Gemini 3.6 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [Gemini 3.7 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [Gemini 3.8 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [Google Gemini Flash Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 54/запрос (~10,8 руб) |
-| [Google Gemini Pro Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 38/запрос (~7,6 руб) |
-| [Google: Gemini 2.5 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Google: Gemini 2.5 Pro Preview 05-06](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Google: Gemini 2.5 Pro Preview 06-05](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Google: Gemini 3 Flash Preview](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Google: Gemini 3.1 Flash Lite](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [Google: Gemini 3.1 Flash Lite Preview](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [Google: Gemini 3.1 Pro Preview Custom Tools](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 38/запрос (~7,6 руб) |
-| [Google: Gemini 3.5 Flash Lite](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 13/запрос (~2,6 руб) |
-| [Google: Gemini 3.6 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Google: Gemma 2 27B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [Google: Gemma 3 4B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Google: Gemma 3 12B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Google: Gemma 3 27B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 4/запрос (~0,8 руб) |
-| [Google: Gemma 4 26B A4B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Google: Gemma 4 26B A4B  (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Google: Gemma 4 31B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 4/запрос (~0,8 руб) |
-| [Google: Gemma 4 31B (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [GPT 6 Astra](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 100/запрос (~20 руб) |
-| [GPT 6 Luna](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [GPT 6 Sol](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 55/запрос (~11 руб) |
-| [GPT 6.1 Sol](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 60/запрос (~12 руб) |
-| [GPT-4.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 40/запрос (~8 руб) |
-| [GPT-5.4](https://docs.pxsto.re/tracker/treker-zaprosy/text/document-creation) | 💠 50/запрос (~10 руб) |
-| [GPT-5.4 Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [GPT-5.4 Nano (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 0/запрос (~0 руб) |
-| [Grok 4.3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [Grok 4.3 Vision](https://docs.pxsto.re/tracker/treker-zaprosy/text/vision) | 💠 20/запрос (~4 руб) |
-| [Grok 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 55/запрос (~11 руб) |
-| [Grok 4.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 55/запрос (~11 руб) |
-| [Grok 4.7](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 40/запрос (~8 руб) |
-| [Grok 4.20 Multi-Agent](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Grok 4.20 Non-Reasoning](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Grok 4.20 Reasoning](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Inception: Mercury 2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [Kimi K3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 100/запрос (~20 руб) |
-| [Magnum v4 72B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 51/запрос (~10,2 руб) |
-| [Mancer: Weaver (alpha)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Meituan: LongCat 2.0](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [Meta: Llama 3.1 8B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Meta: Llama 3.1 70B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Meta: Llama 3.2 1B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Meta: Llama 3.2 3B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Meta: Llama 3.3 70B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 4/запрос (~0,8 руб) |
-| [Meta: Llama 4 Maverick](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [Meta: Llama 4 Scout](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Meta: Llama Guard 4 12B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Meta: Muse Spark 1.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Microsoft: Phi 4](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [MiniMax: MiniMax M1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 24/запрос (~4,8 руб) |
-| [MiniMax: MiniMax M2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [MiniMax: MiniMax M2-her](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 12/запрос (~2,4 руб) |
-| [MiniMax: MiniMax M2.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 12/запрос (~2,4 руб) |
-| [MiniMax: MiniMax M2.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [MiniMax: MiniMax M2.7](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [MiniMax: MiniMax M3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 12/запрос (~2,4 руб) |
-| [MiniMax: MiniMax-01](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [Mistral Large](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 51/запрос (~10,2 руб) |
-| [Mistral Large 2407](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 51/запрос (~10,2 руб) |
-| [Mistral: Codestral 2508](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Mistral: Devstral 2 2512](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Mistral: Ministral 3 3B 2512](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Mistral: Ministral 3 8B 2512](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Mistral: Ministral 3 14B 2512](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Mistral: Mistral Large 3 2512](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 17/запрос (~3,4 руб) |
-| [Mistral: Mistral Medium 3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Mistral: Mistral Medium 3.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Mistral: Mistral Medium 3.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 54/запрос (~10,8 руб) |
-| [Mistral: Mistral Nemo](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Mistral: Mistral Small 3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Mistral: Mistral Small 3.1 24B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 7/запрос (~1,4 руб) |
-| [Mistral: Mistral Small 3.2 24B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Mistral: Mistral Small 4](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Mistral: Mixtral 8x22B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 51/запрос (~10,2 руб) |
-| [Mistral: Saba](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [MoonshotAI Kimi Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 105/запрос (~21 руб) |
-| [MoonshotAI: Kimi K2 0711](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 25/запрос (~5 руб) |
-| [MoonshotAI: Kimi K2 0905](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 27/запрос (~5,4 руб) |
-| [MoonshotAI: Kimi K2 Thinking](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 27/запрос (~5,4 руб) |
-| [MoonshotAI: Kimi K2.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [MoonshotAI: Kimi K2.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 29/запрос (~5,8 руб) |
-| [MoonshotAI: Kimi K2.7 Code](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [MoonshotAI: Kimi K3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 100/запрос (~20 руб) |
-| [Morph: Morph V3 Fast](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 17/запрос (~3,4 руб) |
-| [Morph: Morph V3 Large](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 24/запрос (~4,8 руб) |
-| [MythoMax 13B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Nous: Hermes 3 70B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 12/запрос (~2,4 руб) |
-| [Nous: Hermes 3 405B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 17/запрос (~3,4 руб) |
-| [Nous: Hermes 4 405B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [NVIDIA: Nemotron 3 Nano 30B A3B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [NVIDIA: Nemotron 3 Nano Omni (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [NVIDIA: Nemotron 3 Super](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 3/запрос (~0,6 руб) |
-| [NVIDIA: Nemotron 3 Ultra](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 23/запрос (~4,6 руб) |
-| [NVIDIA: Nemotron 3 Ultra (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [NVIDIA: Nemotron 3.5 Content Safety (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [OpenAI GPT Mini Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [OpenAI: GPT Chat Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 120/запрос (~24 руб) |
-| [OpenAI: GPT-3.5 Turbo (older v0613)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 26/запрос (~5,2 руб) |
-| [OpenAI: GPT-3.5 Turbo 16k](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 38/запрос (~7,6 руб) |
-| [OpenAI: GPT-4.1 Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [OpenAI: GPT-4.1 Nano](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 3/запрос (~0,6 руб) |
-| [OpenAI: GPT-4o](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 80/запрос (~16 руб) |
-| [OpenAI: GPT-4o (2024-05-13)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 113/запрос (~22,6 руб) |
-| [OpenAI: GPT-4o (2024-08-06)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 44/запрос (~8,8 руб) |
-| [OpenAI: GPT-4o (2024-11-20)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 44/запрос (~8,8 руб) |
-| [OpenAI: GPT-4o-mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [OpenAI: GPT-4o-mini (2024-07-18)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [OpenAI: GPT-5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 80/запрос (~16 руб) |
-| [OpenAI: GPT-5 Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [OpenAI: GPT-5 Nano](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 3/запрос (~0,6 руб) |
-| [OpenAI: GPT-5.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 80/запрос (~16 руб) |
-| [OpenAI: GPT-5.1-Codex](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [OpenAI: GPT-5.1-Codex-Max](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [OpenAI: GPT-5.1-Codex-Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 19/запрос (~3,8 руб) |
-| [OpenAI: GPT-5.2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 85/запрос (~17 руб) |
-| [OpenAI: GPT-5.2-Codex](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 32/запрос (~6,4 руб) |
-| [OpenAI: GPT-5.3-Codex](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 32/запрос (~6,4 руб) |
-| [OpenAI: GPT-5.6 Luna](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [OpenAI: GPT-5.6 Terra](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 60/запрос (~12 руб) |
-| [OpenAI: gpt-oss-20b](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [OpenAI: gpt-oss-120b](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [OpenAI: gpt-oss-safeguard-20b](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [OpenAI: o3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 28/запрос (~5,6 руб) |
-| [OpenAI: o3 Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 35/запрос (~7 руб) |
-| [OpenAI: o3 Mini High](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [OpenAI: o4 Mini](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [OpenAI: o4 Mini High](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [Pareto Code Router](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Perceptron: Perceptron Mk1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 14/запрос (~2,8 руб) |
-| [Perplexity: Sonar](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 17/запрос (~3,4 руб) |
-| [Perplexity: Sonar Deep Research](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 28/запрос (~5,6 руб) |
-| [Perplexity: Sonar Pro](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 105/запрос (~21 руб) |
-| [Perplexity: Sonar Pro Search](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 105/запрос (~21 руб) |
-| [Perplexity: Sonar Reasoning Pro](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 28/запрос (~5,6 руб) |
-| [Poolside: Laguna S 2.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Poolside: Laguna S 2.1 (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Poolside: Laguna XS 2.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Poolside: Laguna XS 2.1 (free)](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 1/запрос (~0,2 руб) |
-| [Qwen: Qwen-Plus](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [Qwen: Qwen2.5 7B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen2.5 VL 72B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [Qwen: Qwen3 14B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 9/запрос (~1,8 руб) |
-| [Qwen: Qwen3 30B A3B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 4/запрос (~0,8 руб) |
-| [Qwen: Qwen3 30B A3B Instruct 2507](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen3 32B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen3 235B A22B Instruct 2507](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Qwen: Qwen3 235B A22B Thinking 2507](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 29/запрос (~5,8 руб) |
-| [Qwen: Qwen3 Coder 30B A3B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen3 Coder 480B A35B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [Qwen: Qwen3 Coder Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 9/запрос (~1,8 руб) |
-| [Qwen: Qwen3 Coder Next](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 9/запрос (~1,8 руб) |
-| [Qwen: Qwen3 Next 80B A3B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Qwen: Qwen3 Next 80B A3B Thinking](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 7/запрос (~1,4 руб) |
-| [Qwen: Qwen3 VL 8B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 4/запрос (~0,8 руб) |
-| [Qwen: Qwen3 VL 30B A3B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Qwen: Qwen3 VL 30B A3B Thinking](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 14/запрос (~2,8 руб) |
-| [Qwen: Qwen3 VL 235B A22B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [Qwen: Qwen3.5 397B A17B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 24/запрос (~4,8 руб) |
-| [Qwen: Qwen3.5 Plus 2026-02-15](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [Qwen: Qwen3.5 Plus 2026-04-20](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [Qwen: Qwen3.5-9B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen3.5-27B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 15/запрос (~3 руб) |
-| [Qwen: Qwen3.5-35B-A3B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 9/запрос (~1,8 руб) |
-| [Qwen: Qwen3.5-122B-A10B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [Qwen: Qwen3.5-Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen3.6 27B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 20/запрос (~4 руб) |
-| [Qwen: Qwen3.6 35B A3B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 9/запрос (~1,8 руб) |
-| [Qwen: Qwen3.6 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [Qwen: Qwen3.6 Plus](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 19/запрос (~3,8 руб) |
-| [Qwen: Qwen3.7 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Qwen: Qwen3.7 Plus](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 13/запрос (~2,6 руб) |
-| [Qwen2.5 72B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Qwen2.5 Coder 32B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 14/запрос (~2,8 руб) |
-| [Reka Edge](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Reka Flash 3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Relace: Relace Apply 3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [Relace: Relace Search](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [ReMM SLERP 13B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 9/запрос (~1,8 руб) |
-| [Sao10K: Llama 3 8B Lunaris](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [Sao10K: Llama 3.1 Euryale 70B v2.2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 14/запрос (~2,8 руб) |
-| [StepFun: Step 3.5 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [StepFun: Step 3.7 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [Tencent: Hunyuan A13B Instruct](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 5/запрос (~1 руб) |
-| [Tencent: Hy3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 4/запрос (~0,8 руб) |
-| [Tencent: Hy3 preview](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 2/запрос (~0,4 руб) |
-| [TheDrummer: Cydonia 24B V4.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [TheDrummer: Skyfall 36B V2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [TheDrummer: UnslopNemo 12B](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Thinking Machines: Inkling](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 27/запрос (~5,4 руб) |
-| [Upstage: Solar Pro 3](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Venice: Uncensored](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 6/запрос (~1,2 руб) |
-| [Web Search](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Writer: Palmyra X5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 33/запрос (~6,6 руб) |
-| [xAI: Grok 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 45/запрос (~9 руб) |
-| [xAI: Grok 4.20](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [xAI: Grok 4.20 Multi-Agent](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [xAI: Grok Build 0.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 26/запрос (~5,2 руб) |
-| [xAI: Grok Latest](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 44/запрос (~8,8 руб) |
-| [Xiaomi: MiMo-V2.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 3/запрос (~0,6 руб) |
-| [Xiaomi: MiMo-V2.5-Pro](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 11/запрос (~2,2 руб) |
-| [Z.ai: GLM 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 24/запрос (~4,8 руб) |
-| [Z.ai: GLM 4.5 Air](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 8/запрос (~1,6 руб) |
-| [Z.ai: GLM 4.5V](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Z.ai: GLM 4.6](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Z.ai: GLM 4.6V](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Z.ai: GLM 4.7](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 18/запрос (~3,6 руб) |
-| [Z.ai: GLM 4.7 Flash](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 3/запрос (~0,6 руб) |
-| [Z.ai: GLM 5](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 30/запрос (~6 руб) |
-| [Z.ai: GLM 5 Turbo](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Z.ai: GLM 5.1](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 10/запрос (~2 руб) |
-| [Z.ai: GLM 5.2](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 21/запрос (~4,2 руб) |
-| [Z.ai: GLM 5V Turbo](https://docs.pxsto.re/tracker/treker-zaprosy/text) | 💠 28/запрос (~5,6 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| AionLabs: Aion-2.0 | 21 AI за запрос | 4,2 ₽ |
+| Anthropic: Claude Sonnet 5 | 40 AI за запрос | 8 ₽ |
+| Body Builder (beta) | 1 AI за запрос | 0,2 ₽ |
+| Claude 4.5 Haiku | 25 AI за запрос | 5 ₽ |
+| Claude Fable 5.1 | 120 AI за запрос | 24 ₽ |
+| Claude Haiku 4.5 | 15 AI за запрос | 3 ₽ |
+| Claude Haiku 5.5 | 15 AI за запрос | 3 ₽ |
+| Claude Opus 4.6 | 75 AI за запрос | 15 ₽ |
+| Claude Opus 4.7 | 75 AI за запрос | 15 ₽ |
+| Claude Opus 4.8 | 75 AI за запрос | 15 ₽ |
+| Claude Opus 5.5 | 55 AI за запрос | 11 ₽ |
+| Claude Sonnet 4.6 | 45 AI за запрос | 9 ₽ |
+| Claude Sonnet 5.5 | 55 AI за запрос | 11 ₽ |
+| Composer 2.5 | 10 AI за запрос | 2 ₽ |
+| Composer 2.5 Fast | 25 AI за запрос | 5 ₽ |
+| DeepSeek V3.2 | 5 AI за запрос | 1 ₽ |
+| DeepSeek V4.1 Flash | 15 AI за запрос | 3 ₽ |
+| DeepSeek: DeepSeek V3 | 8 AI за запрос | 1,6 ₽ |
+| DeepSeek: DeepSeek V4 Flash | 15 AI за запрос | 3 ₽ |
+| DeepSeek: DeepSeek V4 Pro | 30 AI за запрос | 6 ₽ |
+| Gemini 2.5 Flash Lite | 5 AI за запрос | 1 ₽ |
+| Gemini 2.5 Pro | 50 AI за запрос | 10 ₽ |
+| Gemini 3.1 Pro | 60 AI за запрос | 12 ₽ |
+| Gemini 3.5 Flash | 50 AI за запрос | 10 ₽ |
+| Gemini 3.6 Flash | 25 AI за запрос | 5 ₽ |
+| Gemini 3.7 Flash | 25 AI за запрос | 5 ₽ |
+| Gemini 3.8 Flash | 25 AI за запрос | 5 ₽ |
+| Google Gemma 4 31B | 1 AI за запрос | 0,2 ₽ |
+| Google: Gemini 2.5 Flash | 10 AI за запрос | 2 ₽ |
+| Google: Gemini 3 Flash Preview | 30 AI за запрос | 6 ₽ |
+| Google: Gemini 3.1 Flash Lite | 20 AI за запрос | 4 ₽ |
+| Google: Gemini 3.1 Flash Lite Preview | 20 AI за запрос | 4 ₽ |
+| GPT Последняя версия | 50 AI за запрос | 10 ₽ |
+| GPT-5.4 Nano (бесплатная) | 0 AI за запрос | 0 ₽ |
+| Grok 4.20 Multi-Agent | 5 AI за запрос | 1 ₽ |
+| Grok 4.20 Non-Reasoning | 5 AI за запрос | 1 ₽ |
+| Grok 4.20 Reasoning | 5 AI за запрос | 1 ₽ |
+| Grok 4.3 | 15 AI за запрос | 3 ₽ |
+| Grok 4.3 Vision | 20 AI за запрос | 4 ₽ |
+| Grok 4.6 | 55 AI за запрос | 11 ₽ |
+| Grok 4.7 | 40 AI за запрос | 8 ₽ |
+| MoonshotAI: Kimi K3 | 100 AI за запрос | 20 ₽ |
+| OpenAI: o3 Mini | 35 AI за запрос | 7 ₽ |
+| Qwen: Qwen3.7 Flash | 2 AI за запрос | 0,4 ₽ |
+| Venice: Uncensored | 6 AI за запрос | 1,2 ₽ |
+| Web Search | 30 AI за запрос | 6 ₽ |
+| xAI: Grok 4.5 | 45 AI за запрос | 9 ₽ |
+| xAI: Grok Build 0.1 | 26 AI за запрос | 5,2 ₽ |
 
 ## Изображения
 
-Активных вариантов: 26.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/foto)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [FLUX.2 Flex](https://docs.pxsto.re/tracker/treker-zaprosy/photo/flux-2-flex) | 💠 60/запрос (~12 руб) |
-| [Flux.2 Klein 4B](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 10/запрос (~2 руб) |
-| [Flux.2 Klein 9B](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 15/запрос (~3 руб) |
-| [FLUX.2 Max](https://docs.pxsto.re/tracker/treker-zaprosy/photo/flux-2-max) | 💠 50/запрос (~10 руб) |
-| [FLUX.2 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/photo/flux-2-pro) | 💠 25/запрос (~5 руб) |
-| [GPT Image 2](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 40/запрос (~8 руб) |
-| [GPT Image 2 Plus](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 40/запрос (~8 руб) |
-| [GPT Image 2.5](https://docs.pxsto.re/tracker/treker-zaprosy/photo/gpt-image) | 💠 80/запрос (~16 руб) |
-| [GPT Image 2.5 Flare](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 40/запрос (~8 руб) |
-| [Grok Imagine 2.0 Image](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 25/запрос (~5 руб) |
-| [Kling 2.1 Image](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 30/запрос (~6 руб) |
-| [Kling 3.0 Image](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 30/запрос (~6 руб) |
-| [Kling 3.0 Omni Image](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 30/запрос (~6 руб) |
-| [Kling O1 Image](https://docs.pxsto.re/tracker/treker-zaprosy/photo/kling-image) | 💠 30/запрос (~6 руб) |
-| [Midjourney](https://docs.pxsto.re/tracker/treker-zaprosy/photo/midjourney) | 💠 40/запрос (~8 руб) |
-| [Nano Banana](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 40/запрос (~8 руб) |
-| [Nano Banana 2](https://docs.pxsto.re/tracker/treker-zaprosy/photo/nano-banana) | 💠 40/запрос (~8 руб) |
-| [Nano Banana 2 Lite](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 40/запрос (~8 руб) |
-| [Nano Banana 2.1](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 40/запрос (~8 руб) |
-| [Nano Banana Pro](https://docs.pxsto.re/tracker/treker-zaprosy/photo/nano-banana-pro) | 💠 40/запрос (~8 руб) |
-| [Qwen Image 3.0 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 27/запрос (~5,4 руб) |
-| [SeeDream 4.0](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 25/запрос (~5 руб) |
-| [SeeDream 4.5](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 35/запрос (~7 руб) |
-| [Seedream 5 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/photo) | 💠 60/запрос (~12 руб) |
-| [Seedream 5.0 Lite](https://docs.pxsto.re/tracker/treker-zaprosy/photo/seedream) | 💠 30/запрос (~6 руб) |
-| [Topaz Image Upscale](https://docs.pxsto.re/tracker/treker-zaprosy/photo/image-upscale) | 💠 5/запрос (~1 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| FLUX.2 Flex | 60 AI за запрос | 12 ₽ |
+| Flux.2 Klein 4B | 10 AI за запрос | 2 ₽ |
+| Flux.2 Klein 9B | 15 AI за запрос | 3 ₽ |
+| FLUX.2 Max | 50 AI за запрос | 10 ₽ |
+| FLUX.2 Pro | 25 AI за запрос | 5 ₽ |
+| GPT Image 2.6 | 80 AI за запрос | 16 ₽ |
+| Grok Imagine 2.0 Image | 25 AI за запрос | 5 ₽ |
+| Kling 2.1 Image | 30 AI за запрос | 6 ₽ |
+| Kling 3.0 Image | 30 AI за запрос | 6 ₽ |
+| Kling 3.0 Omni Image | 30 AI за запрос | 6 ₽ |
+| Kling 4.0 Image | 30 AI за запрос | 6 ₽ |
+| Kling O1 Image | 30 AI за запрос | 6 ₽ |
+| Midjourney | 40 AI за запрос | 8 ₽ |
+| Nano Banana | 40 AI за запрос | 8 ₽ |
+| Nano Banana 2 | 40 AI за запрос | 8 ₽ |
+| Nano Banana 2 Lite | 40 AI за запрос | 8 ₽ |
+| Nano Banana 2.1 | 40 AI за запрос | 8 ₽ |
+| Nano Banana Pro | 40 AI за запрос | 8 ₽ |
+| Qwen Image 3.0 Pro | 27 AI за запрос | 5,4 ₽ |
+| SeeDream 4.0 | 25 AI за запрос | 5 ₽ |
+| SeeDream 4.5 | 35 AI за запрос | 7 ₽ |
+| Seedream 5 Pro | 60 AI за запрос | 12 ₽ |
+| Seedream 5.0 Lite | 30 AI за запрос | 6 ₽ |
+| Topaz Image Upscale | 5 AI за запрос | 1 ₽ |
 
 ## Видео
 
-Активных вариантов: 71.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/video)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [FLUX 3 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 150/сек (~30 руб) |
-| [FLUX 3 Video Draft](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 50/сек (~10 руб) |
-| [Grok Imagine Upscale](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 30/сек (~6 руб) |
-| [Grok Imagine Video](https://docs.pxsto.re/tracker/treker-zaprosy/video/grok-video) | 💠 30/сек (~6 руб) |
-| [Grok Imagine Video 1.5](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 30–60/сек (~6–12 руб) |
-| [Grok Imagine Video 1.5 Fast](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 20/сек (~4 руб) |
-| [Grok Imagine Video Extend](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 30/сек (~6 руб) |
-| [HappyHorse 1.0 Image to Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [HappyHorse 1.0 Reference to Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [HappyHorse 1.0 Text to Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [HappyHorse 1.0 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 90/сек (~18 руб) |
-| [HappyHorse 1.0 Video Edit](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60–90/сек (~12–18 руб) |
-| [HappyHorse 1.1 Image to Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [HappyHorse 1.1 Reference to Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [HappyHorse 1.1 Text to Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [HappyHorse 1.1 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Kling 2.1 Master Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 100/сек (~20 руб) |
-| [Kling 2.1 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 50/сек (~10 руб) |
-| [Kling 2.5 Turbo](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-2-5) | 💠 80/сек (~16 руб) |
-| [Kling 2.5 Turbo Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-2-5-pro) | 💠 50/сек (~10 руб) |
-| [Kling 2.6](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-2-6) | 💠 80/сек (~16 руб) |
-| [Kling 2.6 Motion Control](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-2-6-motion-control) | 💠 60/сек (~12 руб) |
-| [Kling 2.6 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-2-6-pro) | 💠 60/сек (~12 руб) |
-| [Kling 3.0](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling) | 💠 150/сек (~30 руб) |
-| [Kling 3.0 Motion Control](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-3-motion-control) | 💠 80/сек (~16 руб) |
-| [Kling 3.0 Motion Control Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-3-motion-control-pro) | 💠 80/сек (~16 руб) |
-| [Kling 3.0 Omni](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-3-omni) | 💠 80/сек (~16 руб) |
-| [Kling 3.0 Omni Edit](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-3-omni-edit) | 💠 80/сек (~16 руб) |
-| [Kling 3.0 Omni Edit Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-3-omni-edit-pro) | 💠 150/сек (~30 руб) |
-| [Kling 3.0 Omni Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-3-omni-pro) | 💠 150/сек (~30 руб) |
-| [Kling 3.0 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-pro) | 💠 150/сек (~30 руб) |
-| [Kling 3.0 Turbo Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 80/сек (~16 руб) |
-| [Kling 4.0 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 100/сек (~20 руб) |
-| [Kling O1](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-omni) | 💠 80/сек (~16 руб) |
-| [Kling O1 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video/kling-omni-pro) | 💠 80/сек (~16 руб) |
-| [Kling O1 Video Edit](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 80/сек (~16 руб) |
-| [Midjourney Video](https://docs.pxsto.re/tracker/treker-zaprosy/video/midjourney-video) | 💠 28/сек (~5,6 руб) |
-| [MiniMax 2.0](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [MiniMax 2.3 Fast](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 40/сек (~8 руб) |
-| [MiniMax Hailuo 2.3](https://docs.pxsto.re/tracker/treker-zaprosy/video/minimax-hailuo) | 💠 60/сек (~12 руб) |
-| [Minimax Hailuo H3](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Omni Flash Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 40/сек (~8 руб) |
-| [SeeDance 1.0](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 20/сек (~4 руб) |
-| [SeeDance 1.0 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [SeeDance 1.0 Pro Fast](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 20/сек (~4 руб) |
-| [SeeDance 1.5 Pro](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [SeeDance 2.0 Fast](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 70/сек (~14 руб) |
-| [SeeDance 2.0 Mini](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Topaz Video Upscale](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 50/сек (~10 руб) |
-| [Veo 3.1 Extend](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 163/запрос (~32,6 руб) |
-| [Veo 3.1 Fast](https://docs.pxsto.re/tracker/treker-zaprosy/video/veo-fast) | 💠 70–163/запрос (~14–32,6 руб) |
-| [Veo 3.1 Lite](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 35–88/запрос (~7–17,6 руб) |
-| [Veo 3.1 Lite Relaxed](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 50/запрос (~10 руб) |
-| [Veo 3.1 Upscale](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 13/запрос (~2,6 руб) |
-| [Vidu Q4](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 250/сек (~50 руб) |
-| [Wan 2.6 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Wan 2.7](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Wan 2.7 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Wan 2.7 Video Edit](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Wan 3.0 Video](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
-| [Wan 3.0 Video Prime](https://docs.pxsto.re/tracker/treker-zaprosy/video) | 💠 60/сек (~12 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| FLUX 3 Video | 150 AI за секунду | 30 ₽ |
+| FLUX 3 Video Draft | 50 AI за секунду | 10 ₽ |
+| Grok Imagine Upscale | 30 AI за секунду | 6 ₽ |
+| Grok Imagine Video | 30 AI за секунду | 6 ₽ |
+| Grok Imagine Video 1.5 | 30 AI за секунду | 6 ₽ |
+| Grok Imagine Video 1.5 Fast | 20 AI за секунду | 4 ₽ |
+| Grok Imagine Video Extend | 30 AI за секунду | 6 ₽ |
+| HappyHorse 1.0 Image to Video | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.0 Reference to Video | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.0 Text to Video | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.0 Video | 90 AI за секунду | 18 ₽ |
+| HappyHorse 1.0 Video Edit | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.1 Image to Video | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.1 Reference to Video | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.1 Text to Video | 60 AI за секунду | 12 ₽ |
+| HappyHorse 1.1 Video | 60 AI за секунду | 12 ₽ |
+| Kling 2.1 Master Video | 100 AI за секунду | 20 ₽ |
+| Kling 2.1 Video | 50 AI за секунду | 10 ₽ |
+| Kling 2.5 Turbo | 80 AI за секунду | 16 ₽ |
+| Kling 2.5 Turbo Pro | 50 AI за секунду | 10 ₽ |
+| Kling 2.6 | 80 AI за секунду | 16 ₽ |
+| Kling 2.6 Motion Control | 60 AI за секунду | 12 ₽ |
+| Kling 2.6 Pro | 60 AI за секунду | 12 ₽ |
+| Kling 3.0 | 150 AI за секунду | 30 ₽ |
+| Kling 3.0 Motion Control | 80 AI за секунду | 16 ₽ |
+| Kling 3.0 Motion Control Pro | 80 AI за секунду | 16 ₽ |
+| Kling 3.0 Omni | 80 AI за секунду | 16 ₽ |
+| Kling 3.0 Omni Edit | 80 AI за секунду | 16 ₽ |
+| Kling 3.0 Omni Edit Pro | 150 AI за секунду | 30 ₽ |
+| Kling 3.0 Omni Pro | 150 AI за секунду | 30 ₽ |
+| Kling 3.0 Pro | 150 AI за секунду | 30 ₽ |
+| Kling 3.0 Turbo Video | 80 AI за секунду | 16 ₽ |
+| Kling 4.0 Video | 100 AI за секунду | 20 ₽ |
+| Kling O1 | 80 AI за секунду | 16 ₽ |
+| Kling O1 Pro | 80 AI за секунду | 16 ₽ |
+| Kling O1 Video Edit | 80 AI за секунду | 16 ₽ |
+| Midjourney Video | 28 AI за секунду | 5,6 ₽ |
+| MiniMax 2.0 | 60 AI за секунду | 12 ₽ |
+| MiniMax 2.3 Fast | 40 AI за секунду | 8 ₽ |
+| MiniMax H3 Fast | 36 AI за секунду | 7,2 ₽ |
+| MiniMax H3 Lite | 20 AI за секунду | 4 ₽ |
+| MiniMax H3 Max | 36 AI за секунду | 7,2 ₽ |
+| MiniMax H3 Max Turbo | 20 AI за секунду | 4 ₽ |
+| MiniMax Hailuo 2.3 | 60 AI за секунду | 12 ₽ |
+| Minimax Hailuo H3 | 60 AI за секунду | 12 ₽ |
+| Omni Flash Video | 40 AI за секунду | 8 ₽ |
+| SeeDance 1.0 | 20 AI за секунду | 4 ₽ |
+| SeeDance 1.0 Pro | 60 AI за секунду | 12 ₽ |
+| SeeDance 1.0 Pro Fast | 20 AI за секунду | 4 ₽ |
+| SeeDance 2.0 Fast | 70 AI за секунду | 14 ₽ |
+| SeeDance 2.0 Mini | 60 AI за секунду | 12 ₽ |
+| Topaz Video Upscale | 50 AI за секунду | 10 ₽ |
+| Veo 3.1 Extend | 163 AI за запрос | 32,6 ₽ |
+| Veo 3.1 Fast | 70 AI за запрос | 14 ₽ |
+| Veo 3.1 Lite | 35 AI за запрос | 7 ₽ |
+| Veo 3.1 Lite Relaxed | 50 AI за запрос | 10 ₽ |
+| Veo 3.1 Upscale | 13 AI за запрос | 2,6 ₽ |
+| Vidu Q4 | 250 AI за секунду | 50 ₽ |
+| Wan 2.6 Video | 60 AI за секунду | 12 ₽ |
+| Wan 2.7 | 60 AI за секунду | 12 ₽ |
+| Wan 2.7 Video Edit | 60 AI за секунду | 12 ₽ |
+| Wan 3.0 Video | 60 AI за секунду | 12 ₽ |
+| Wan 3.0 Video Prime | 60 AI за секунду | 12 ₽ |
 
 ## Озвучивание текста
 
-Активных вариантов: 10.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi/ozvuchivanie-teksta)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [Eleven v4](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 72/3000 симв. (~14,4 руб) |
-| [Eleven v4 Turbo](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 36/3000 симв. (~7,2 руб) |
-| [ElevenLabs Multilingual V2](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 146/3000 симв. (~29,2 руб) |
-| [ElevenLabs Text to Dialogue](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 146/3000 симв. (~29,2 руб) |
-| [ElevenLabs Text to Speech](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 146/3000 симв. (~29,2 руб) |
-| [Gemini 2.5 Flash TTS](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 19/3000 симв. (~3,8 руб) |
-| [Gemini 2.5 Pro TTS](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 38/3000 симв. (~7,6 руб) |
-| [Gemini 3.1 Flash TTS](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 38/3000 симв. (~7,6 руб) |
-| [Gemini 3.8 Flash Lite TTS](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 12/3000 симв. (~2,4 руб) |
-| [Gemini 3.8 Flash TTS](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) | 💠 17/3000 симв. (~3,4 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| Eleven v4 | 72 AI за 3000 символов | 14,4 ₽ |
+| Eleven v4 Turbo | 36 AI за 3000 символов | 7,2 ₽ |
+| ElevenLabs Multilingual V2 | 146 AI за 3000 символов | 29,2 ₽ |
+| ElevenLabs Text to Dialogue | 146 AI за 3000 символов | 29,2 ₽ |
+| ElevenLabs Text to Speech | 146 AI за 3000 символов | 29,2 ₽ |
+| Fish Audio S2.1 Pro | 2 AI за 3000 символов | 0,4 ₽ |
+| HeyGen Voice Turbo | 6 AI за 3000 символов | 1,2 ₽ |
 
 ## Распознавание речи
 
-Активных вариантов: 12.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi/rasshifrovka-audio)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [Deepgram: Nova-3](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [Google: Chirp 3](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 8/мин (~1,6 руб) |
-| [Mistral: Voxtral Mini Transcribe](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [NVIDIA: Parakeet TDT 0.6B v3](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [OpenAI: GPT-4o Mini Transcribe](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/запрос (~1 руб) |
-| [OpenAI: GPT-4o Transcribe](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/запрос (~1 руб) |
-| [OpenAI: Whisper 1](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [OpenAI: Whisper Large V3](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [OpenAI: Whisper Large V3 Turbo](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [Speech To Text](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [Voxtral Mini Transcribe](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
-| [xAI: Grok STT 1.0](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog) | 💠 5/мин (~1 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| Deepgram: Nova-3 | 5 AI за минуту | 1 ₽ |
+| Google: Chirp 3 | 8 AI за минуту | 1,6 ₽ |
+| Mistral: Voxtral Mini Transcribe | 5 AI за минуту | 1 ₽ |
+| NVIDIA: Parakeet TDT 0.6B v3 | 5 AI за минуту | 1 ₽ |
+| OpenAI: GPT-4o Mini Transcribe | 5 AI за запрос | 1 ₽ |
+| OpenAI: GPT-4o Transcribe | 5 AI за запрос | 1 ₽ |
+| OpenAI: Whisper 1 | 5 AI за минуту | 1 ₽ |
+| OpenAI: Whisper Large V3 | 5 AI за минуту | 1 ₽ |
+| OpenAI: Whisper Large V3 Turbo | 5 AI за минуту | 1 ₽ |
+| Speech To Text | 5 AI за минуту | 1 ₽ |
+| Voxtral Mini Transcribe | 5 AI за минуту | 1 ₽ |
+| xAI: Grok STT 1.0 | 5 AI за минуту | 1 ₽ |
 
 ## Обработка и создание аудио
 
-Активных вариантов: 3.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [ElevenLabs Audio Isolation](https://docs.pxsto.re/tracker/treker-zaprosy/voice) | 💠 49/мин (~9,8 руб) |
-| [ElevenLabs Sound Effect](https://docs.pxsto.re/tracker/treker-zaprosy/voice) | 💠 10/запрос (~2 руб) |
-| [ElevenLabs Voice Changer](https://docs.pxsto.re/tracker/treker-zaprosy/voice) | 💠 49/мин (~9,8 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| ElevenLabs Audio Isolation | 49 AI за минуту | 9,8 ₽ |
+| ElevenLabs Sound Effect | 10 AI за запрос | 2 ₽ |
+| ElevenLabs Voice Changer | 49 AI за минуту | 9,8 ₽ |
 
 ## Музыка
 
-Активных вариантов: 3.
+[Как отправить запрос](https://docs.pxsto.re/tracker/treker-zaprosy/muzyka)
 
-| Модель | Стоимость |
-| --- | ---: |
-| [FlowMusic](https://docs.pxsto.re/tracker/treker-zaprosy/music/flow-music) | 💠 30/запрос (~6 руб) |
-| [Producer (Google Lyria 3)](https://docs.pxsto.re/tracker/treker-zaprosy/music/producer) | 💠 30/запрос (~6 руб) |
-| [Suno](https://docs.pxsto.re/tracker/treker-zaprosy/music/suno) | 💠 30/запрос (~6 руб) |
+| Модель | Стоимость | В рублях |
+| --- | --- | ---: |
+| FlowMusic | 30 AI за запрос | 6 ₽ |
+| Producer (Google Lyria 3) | 30 AI за запрос | 6 ₽ |
+| Suno | 30 AI за запрос | 6 ₽ |
 
-[Операции музыки и их стоимость](https://docs.pxsto.re/info/muzykalnye-modeli-i-operacii).
+[Операции с музыкой и их стоимость](muzykalnye-modeli-i-operacii.md)

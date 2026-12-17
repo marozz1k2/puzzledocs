@@ -6,11 +6,11 @@ PxAI Tracker позволяет вызывать модели из команд 
 
 ## Каталоги моделей
 
-- [Текстовые модели](https://docs.pxsto.re/tracker/treker-zaprosy/text).
-- [Фото-модели](https://docs.pxsto.re/tracker/treker-zaprosy/photo).
+- [Текстовые модели](https://docs.pxsto.re/tracker/treker-zaprosy/tekstovye-modeli).
+- [Фото-модели](https://docs.pxsto.re/tracker/treker-zaprosy/foto).
 - [Видео-модели](https://docs.pxsto.re/tracker/treker-zaprosy/video).
-- [Голосовые модели](https://docs.pxsto.re/tracker/treker-zaprosy/voice), включая [синтез речи](https://docs.pxsto.re/tracker/treker-zaprosy/voice/speech-catalog) и [распознавание речи](https://docs.pxsto.re/tracker/treker-zaprosy/voice/transcription-catalog).
-- [Музыкальные модели](https://docs.pxsto.re/tracker/treker-zaprosy/music): Suno, Producer и FlowMusic.
+- [Голосовые модели](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi), включая [синтез речи](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi/ozvuchivanie-teksta) и [распознавание речи](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi/rasshifrovka-audio).
+- [Музыкальные модели](https://docs.pxsto.re/tracker/treker-zaprosy/muzyka): Suno, Producer и FlowMusic.
 
 ## Ответы в группы и топики Telegram
 
@@ -29,7 +29,7 @@ PxAI Tracker позволяет вызывать модели из команд 
   "bot": "{{BOT_USERNAME_TEXT}}", // обязательно: username бота.
   "token": "[Ваш API-токен]", // обязательно: API-токен бота.
   "user": "{{USER_ID_TEXT}}", // обязательно: ID пользователя.
-  "model": "gpt_5", // обязательно: ключ модели.
+  "model": "gpt_last", // обязательно: ключ модели.
   "prompt": "{{prompt}}", // обычно обязательно: текст задачи.
   "send_answer": true // необязательно: отправить результат пользователю.
 }

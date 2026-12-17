@@ -43,37 +43,22 @@ ID файла относится к боту, который его получи
 
 ## Модели распознавания
 
-Список и базовая стоимость сверены 10.10.2026. Запросы требуют действующей подписки. Минутная ставка умножается на длительность записи в секундах и делится на 60. Длительность округляется вверх до целой секунды; дробная ставка сохраняется, итог округляется вверх до целого AI один раз. Например, минута по ставке 1,5 AI/мин стоит 2 AI. Цена без единицы времени указана за запрос.
+Базовые цены на 17 декабря 2026 года. Для стандартной расшифровки используйте `gpt_audio`. Проверьте единицу расчёта перед отправкой длинной записи.
 
-| Ключ `model`                        | Модель                           |    Стоимость |
-| ----------------------------------- | -------------------------------- | -----------: |
-| `gpt_audio`                         | Voxtral Mini Transcribe          |          💠2 |
-| `deepgram_nova_3`                   | Deepgram: Nova-3                 |   💠2,15/мин |
-| `google_chirp_3`                    | Google: Chirp 3                  |      💠8/мин |
-| `mistralai_voxtral_mini_transcribe` | Mistral: Voxtral Mini Transcribe |    💠1,5/мин |
-| `nvidia_parakeet_tdt_0_6b_v3`       | NVIDIA: Parakeet TDT 0.6B v3     |   💠0,75/мин |
-| `openai_gpt_4o_mini_transcribe`     | OpenAI: GPT-4o Mini Transcribe   |          💠3 |
-| `openai_gpt_4o_transcribe`          | OpenAI: GPT-4o Transcribe        |          💠5 |
-| `openai_whisper_1`                  | OpenAI: Whisper 1                |      💠3/мин |
-| `openai_whisper_large_v3`           | OpenAI: Whisper Large V3         | 💠0,2333/мин |
-| `openai_whisper_large_v3_turbo`     | OpenAI: Whisper Large V3 Turbo   |    💠0,1/мин |
-| `qwen_qwen3_asr_flash_2026_02_10`   | Qwen: Qwen3 ASR Flash            |   💠1,05/мин |
-| `x_ai_grok_stt_1_0`                 | xAI: Grok STT 1.0                | 💠0,8333/мин |
-
-| Ключ `model`                        | Модель                           |    Стоимость |
-| ----------------------------------- | -------------------------------- | -----------: |
-| `gpt_audio`                         | Voxtral Mini Transcribe          |          💠2 |
-| `deepgram_nova_3`                   | Deepgram: Nova-3                 |   💠2,15/мин |
-| `google_chirp_3`                    | Google: Chirp 3                  |      💠8/мин |
-| `mistralai_voxtral_mini_transcribe` | Mistral: Voxtral Mini Transcribe |    💠1,5/мин |
-| `nvidia_parakeet_tdt_0_6b_v3`       | NVIDIA: Parakeet TDT 0.6B v3     |   💠0,75/мин |
-| `openai_gpt_4o_mini_transcribe`     | OpenAI: GPT-4o Mini Transcribe   |          💠3 |
-| `openai_gpt_4o_transcribe`          | OpenAI: GPT-4o Transcribe        |          💠5 |
-| `openai_whisper_1`                  | OpenAI: Whisper 1                |      💠3/мин |
-| `openai_whisper_large_v3`           | OpenAI: Whisper Large V3         | 💠0,2333/мин |
-| `openai_whisper_large_v3_turbo`     | OpenAI: Whisper Large V3 Turbo   |    💠0,1/мин |
-| `qwen_qwen3_asr_flash_2026_02_10`   | Qwen: Qwen3 ASR Flash            |   💠1,05/мин |
-| `x_ai_grok_stt_1_0`                 | xAI: Grok STT 1.0                | 💠0,8333/мин |
+| Ключ `model` | Модель | Стоимость |
+| --- | --- | ---: |
+| `gpt_audio` | Voxtral Mini Transcribe | 5 AI за минуту |
+| `catalog_elevenlabs_speech_to_text` | Speech To Text | 5 AI за минуту |
+| `deepgram_nova_3` | Deepgram: Nova-3 | 5 AI за минуту |
+| `mistralai_voxtral_mini_transcribe` | Mistral: Voxtral Mini Transcribe | 5 AI за минуту |
+| `nvidia_parakeet_tdt_0_6b_v3` | NVIDIA: Parakeet TDT 0.6B v3 | 5 AI за минуту |
+| `openai_gpt_4o_mini_transcribe` | OpenAI: GPT-4o Mini Transcribe | 5 AI за запрос |
+| `openai_gpt_4o_transcribe` | OpenAI: GPT-4o Transcribe | 5 AI за запрос |
+| `openai_whisper_1` | OpenAI: Whisper 1 | 5 AI за минуту |
+| `openai_whisper_large_v3` | OpenAI: Whisper Large V3 | 5 AI за минуту |
+| `openai_whisper_large_v3_turbo` | OpenAI: Whisper Large V3 Turbo | 5 AI за минуту |
+| `x_ai_grok_stt_1_0` | xAI: Grok STT 1.0 | 5 AI за минуту |
+| `google_chirp_3` | Google: Chirp 3 | 8 AI за минуту |
 
 ## Ответ
 

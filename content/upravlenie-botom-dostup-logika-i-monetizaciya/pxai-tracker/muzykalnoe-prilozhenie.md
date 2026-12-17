@@ -2,6 +2,6 @@
 
 Для музыки сначала выберите включённую модель и операцию, затем передайте её параметры.
 
-[Открыть актуальную инструкцию](https://docs.pxsto.re/tracker/treker-zaprosy/music).
+[Открыть актуальную инструкцию](https://docs.pxsto.re/tracker/treker-zaprosy/muzyka).
 
 [Общий порядок настройки трекера](https://docs.pxsto.re/tracker).

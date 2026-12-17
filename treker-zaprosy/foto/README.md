@@ -33,6 +33,8 @@
 
 ## Модели
 
+Подробные примеры для отдельных моделей приведены по ссылкам ниже.
+
 * [Nano Banana 2](nano-banana-2.md)
 * [Nano Banana Pro](nano-banana-pro.md)
 * [Midjourney](midjourney.md)
@@ -44,3 +46,39 @@
 * [Topaz Image Upscale](topaz-image-upscale.md)
 * [Seedream 5.0 Lite](seedream-5.0-lite.md)
 * [Kling O1 Image](kling-o1-image.md)
+
+## Ключи и базовые цены
+
+В поле `model` укажите ключ из таблицы. Список сверён 17 декабря 2026 года.
+
+| Модель | Ключ `model` | Стоимость |
+| --- | --- | ---: |
+| Topaz Image Upscale | `image_upscale` | 5 AI за запрос |
+| Flux.2 Klein 4B | `catalog_black_forest_labs_flux_2_klein_4b` | 10 AI за запрос |
+| Flux.2 Klein 9B | `catalog_black_forest_labs_flux_2_klein_9b` | 15 AI за запрос |
+| SeeDream 4.0 | `catalog_bytedance_seedream_4_0` | 25 AI за запрос |
+| FLUX.2 Pro | `flux_2_pro` | 25 AI за запрос |
+| Qwen Image 3.0 Pro | `pxai_alibaba_qwen_image_3_0_pro` | 27 AI за запрос |
+| Kling 2.1 Image | `catalog_kuaishou_kling_2_1_image` | 30 AI за запрос |
+| Kling 3.0 Image | `catalog_kuaishou_kling_3_0_image` | 30 AI за запрос |
+| Kling 3.0 Omni Image | `catalog_kuaishou_kling_3_0_omni_image` | 30 AI за запрос |
+| Kling O1 Image | `kling_image` | 30 AI за запрос |
+| Seedream 5.0 Lite | `seedream` | 30 AI за запрос |
+| SeeDream 4.5 | `catalog_bytedance_seedream_4_5` | 35 AI за запрос |
+| Nano Banana | `catalog_google_nano_banana` | 40 AI за запрос |
+| Nano Banana 2 Lite | `catalog_google_nano_banana_2_lite` | 40 AI за запрос |
+| Midjourney | `midjourney` | 40 AI за запрос |
+| Nano Banana 2 | `nano_banana` | 40 AI за запрос |
+| Nano Banana Pro | `nano_banana_pro` | 40 AI за запрос |
+| Nano Banana 2.1 | `pxai_google_nano_banana_2_1` | 40 AI за запрос |
+| FLUX.2 Max | `flux_2_max` | 50 AI за запрос |
+| Seedream 5 Pro | `catalog_bytedance_seedream_5_0_pro` | 60 AI за запрос |
+| FLUX.2 Flex | `flux_2_flex` | 60 AI за запрос |
+| GPT Image 2.6 | `gpt_image` | 80 AI за запрос |
+
+Для следующих моделей выберите нужную карточку в плагине. В трекере передайте `model` со значением `global` и отдельное поле `type` со значением `photo`.
+
+| Модель | Стоимость |
+| --- | ---: |
+| Grok Imagine 2.0 Image | 25 AI за запрос |
+| Kling 4.0 Image | 30 AI за запрос |

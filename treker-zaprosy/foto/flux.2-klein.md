@@ -2,6 +2,8 @@
 
 Лёгкая модель серии FLUX 2 для генерации и редактирования изображений.
 
+Для версии 4B используйте `catalog_black_forest_labs_flux_2_klein_4b` (10 AI), для 9B — `catalog_black_forest_labs_flux_2_klein_9b` (15 AI).
+
 ## Как отправить запрос
 
 В PuzzleBot выберите «Отправить запрос», метод `POST` и вид «Сформированный». Укажите адрес `https://api.pxsto.re/main/puzzlebot-tracker`. Добавьте каждую пару «Ключ / Значение» отдельной строкой. Исходное изображение укажите в поле `images`.
@@ -13,7 +15,7 @@
 | `bot` | `{{BOT_USERNAME_TEXT}}` |
 | `token` | API-токен бота |
 | `user` | `{{USER_ID_TEXT}}` |
-| `model` | `flux_2_klein` |
+| `model` | `catalog_black_forest_labs_flux_2_klein_4b` |
 | `prompt` | `{{prompt}}` |
 | `images` | `https://example.com/reference.jpg` |
 
@@ -24,7 +26,7 @@
 | `bot`             | string  | Да           | Username бота. В PuzzleBot обычно используется `{{BOT_USERNAME_TEXT}}`. |
 | `token`           | string  | Да           | API-токен бота для авторизации запроса. |
 | `user`            | string  | Да           | ID пользователя или сессии. В PuzzleBot обычно используется `{{USER_ID_TEXT}}`. |
-| `model`           | string  | Да           | Точный ключ вызываемой модели: `flux_2_klein`. |
+| `model`           | string  | Да           | Точный ключ вызываемой модели: `catalog_black_forest_labs_flux_2_klein_4b`. |
 | `prompt`          | string  | Да           | описание изображения. |
 | `images`          | string  | Нет          | входное изображение или референс. |
 | `send_answer`     | boolean | Нет          | `true` отправляет результат пользователю. `false` отключает отправку в чат. Сохранение в `{{tracker_answer}}` включается отдельно в настройках бота. По умолчанию `true`. |
