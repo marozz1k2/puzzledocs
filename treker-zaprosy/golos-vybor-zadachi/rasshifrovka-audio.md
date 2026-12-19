@@ -46,14 +46,14 @@ ID файла относится к боту, который его получи
 | Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
 | Deepgram: Nova-3 | `deepgram_nova_3` | 5 AI / мин |
-| Google: Chirp 3 | `google_chirp_3` | 8 AI / мин |
 | Mistral: Voxtral Mini Transcribe | `mistralai_voxtral_mini_transcribe` | 5 AI / мин |
 | NVIDIA: Parakeet TDT 0.6B v3 | `nvidia_parakeet_tdt_0_6b_v3` | 5 AI / мин |
 | OpenAI: Whisper 1 | `openai_whisper_1` | 5 AI / мин |
 | OpenAI: Whisper Large V3 | `openai_whisper_large_v3` | 5 AI / мин |
+| xAI: Grok STT 1.0 | `x_ai_grok_stt_1_0` | 5 AI / мин |
+| Google: Chirp 3 | `google_chirp_3` | 8 AI / мин |
 | OpenAI: Whisper Large V3 Turbo | `openai_whisper_large_v3_turbo` | 5 AI / мин |
 | Voxtral Mini Transcribe | `gpt_audio` | 5 AI / мин |
-| xAI: Grok STT 1.0 | `x_ai_grok_stt_1_0` | 5 AI / мин |
 
 ## Ответ
 

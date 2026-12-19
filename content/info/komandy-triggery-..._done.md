@@ -17,7 +17,6 @@
 
 | Команда | Модель или задача |
 | --- | --- |
-| `aion_labs_aion_2_0_done` | AionLabs: Aion-2.0 |
 | `anthropic_claude_sonnet_5_done` | Anthropic: Claude Sonnet 5 |
 | `catalog_anthropic_claude_haiku_4_5_done` | Claude Haiku 4.5 |
 | `catalog_anthropic_claude_sonnet_4_6_done` | Claude Sonnet 4.6 |

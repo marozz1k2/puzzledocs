@@ -44,24 +44,24 @@
 | Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
 | FLUX 3.1 Image | `flux_3_1` | 84 AI / запрос |
-| FLUX.2 Flex | `flux_2_flex` | 60 AI / запрос |
-| Flux.2 Klein 4B | `catalog_black_forest_labs_flux_2_klein_4b` | 10 AI / запрос |
-| Flux.2 Klein 9B | `catalog_black_forest_labs_flux_2_klein_9b` | 15 AI / запрос |
-| FLUX.2 Max | `flux_2_max` | 50 AI / запрос |
-| FLUX.2 Pro | `flux_2_pro` | 25 AI / запрос |
-| GPT Image 2.6 | `gpt_image` | 80 AI / запрос |
-| Grok Imagine 2.0 Image | `pxai_xai_grok_imagine_2_0_image` | 25 AI / запрос |
-| Midjourney | `midjourney` | 40 AI / запрос |
-| Nano Banana | `catalog_google_nano_banana` | 40 AI / запрос |
-| Nano Banana 2 | `nano_banana` | 40 AI / запрос |
 | Nano Banana 2 Lite | `catalog_google_nano_banana_2_lite` | 40 AI / запрос |
-| Nano Banana 2.1 | `pxai_google_nano_banana_2_1` | 40 AI / запрос |
 | Nano Banana 3 | `nano_banana_3` | 40 AI / запрос |
-| Nano Banana Pro | `nano_banana_pro` | 40 AI / запрос |
 | NovelAI 4.5 Curated | `novelai_4_5_curated` | 40 AI / запрос |
 | NovelAI 4.5 Full | `novelai_4_5_full` | 40 AI / запрос |
 | NovelAI 5 Curated | `novelai_5_curated` | 40 AI / запрос |
 | NovelAI 5 Full | `novelai_5_full` | 40 AI / запрос |
 | Seedream 5 Flash | `seedream_5_flash` | 9 AI / запрос |
-| Seedream 5 Pro | `catalog_bytedance_seedream_5_0_pro` | 60 AI / запрос |
 | SwapFace | `face_swap` | 10 AI / запрос |
+| Nano Banana | `catalog_google_nano_banana` | 40 AI / запрос |
+| Seedream 5 Pro | `catalog_bytedance_seedream_5_0_pro` | 60 AI / запрос |
+| FLUX.2 Max | `flux_2_max` | 50 AI / запрос |
+| Grok Imagine 2.0 Image | `pxai_xai_grok_imagine_2_0_image` | 25 AI / запрос |
+| Flux.2 Klein 9B | `catalog_black_forest_labs_flux_2_klein_9b` | 15 AI / запрос |
+| FLUX.2 Flex | `flux_2_flex` | 60 AI / запрос |
+| Midjourney | `midjourney` | 40 AI / запрос |
+| Flux.2 Klein 4B | `catalog_black_forest_labs_flux_2_klein_4b` | 10 AI / запрос |
+| Nano Banana 2.1 | `pxai_google_nano_banana_2_1` | 40 AI / запрос |
+| Nano Banana Pro | `nano_banana_pro` | 40 AI / запрос |
+| FLUX.2 Pro | `flux_2_pro` | 25 AI / запрос |
+| GPT Image 2.6 | `gpt_image` | 80 AI / запрос |
+| Nano Banana 2 | `nano_banana` | 40 AI / запрос |

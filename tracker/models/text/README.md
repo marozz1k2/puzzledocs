@@ -267,7 +267,6 @@
 | `moonshotai_kimi_k2_7_code`                                | MoonshotAI: Kimi K2.7 Code                  |      💠20 |
 | `qwen_qwen3_5_122b_a10b`                                   | Qwen: Qwen3.5-122B-A10B                     |      💠20 |
 | `qwen_qwen3_6_27b`                                         | Qwen: Qwen3.6 27B                           |      💠20 |
-| `aion_labs_aion_2_0`                                       | AionLabs: Aion-2.0                          |      💠21 |
 | `aion_labs_aion_rp_llama_3_1_8b`                           | AionLabs: Aion-RP 1.0 (8B)                  |      💠21 |
 | `mistralai_devstral_2512`                                  | Mistral: Devstral 2 2512                    |      💠21 |
 | `mistralai_mistral_medium_3`                               | Mistral: Mistral Medium 3                   |      💠21 |
