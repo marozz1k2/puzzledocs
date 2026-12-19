@@ -51,11 +51,11 @@
 
 | Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
+| Fish Audio S2.1 Pro | `pxai_fish_s21_pro_free_tts` | 2 AI / 3000 символов |
+| HeyGen Voice Turbo | `pxai_heygen_voice_turbo` | 6 AI / 3000 символов |
 | SeedAudio 1.5 | `seed_audio_1_5` | 228 AI / 3000 символов |
 | SeedAudio 1.5 JM | `seed_audio_1_5_jm` | 189 AI / 3000 символов |
 | Suno Speech | `suno_speech` | 30 AI / запрос |
-| HeyGen Voice Turbo | `pxai_heygen_voice_turbo` | 6 AI / 3000 символов |
-| Fish Audio S2.1 Pro | `pxai_fish_s21_pro_free_tts` | 2 AI / 3000 символов |
 
 ### Ответ
 

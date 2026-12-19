@@ -64,6 +64,15 @@
 
 | Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
+| Grok Imagine Video | `grok_video` | 30 AI / с |
+| Veo 3.1 Fast | `veo_fast` | 70 AI / запрос |
+| FLUX 3 Video | `pxai_black_forest_labs_flux_3_video` | 150 AI / с |
+| Kling 3.0 Omni | `kling_3_omni` | 80 AI / с |
+| SeeDance 2.0 Fast | `catalog_bytedance_seedance_2_0_fast` | 70 AI / с |
+| SeeDance 2.0 Mini | `catalog_bytedance_seedance_2_0_mini` | 60 AI / с |
+| Grok Imagine Video 1.5 | `pxai_xai_grok_imagine_1_5_video` | 30 AI / с |
+| Kling 2.6 | `kling_2_6` | 80 AI / с |
+| Midjourney Video | `midjourney_video` | 28 AI / с |
 | FLUX 3 Video Draft | `pxai_black_forest_labs_flux_3_video_draft` | 50 AI / с |
 | FLUX 3.1 Video | `flux_3_1_video` | 36 AI / с |
 | Grok Imagine Video 1.5 Fast | `pxai_xai_grok_imagine_video_1_5_fast` | 20 AI / с |
@@ -96,15 +105,6 @@
 | Suno Video | `suno_video` | 50 AI / с |
 | Veo 3.1 Lite | `pxai_google_veo_3_1_lite` | 35 AI / запрос |
 | Wan 3.0 Video | `pxai_alibaba_wan_3_0_video` | 60 AI / с |
-| Kling 2.6 | `kling_2_6` | 80 AI / с |
-| Midjourney Video | `midjourney_video` | 28 AI / с |
-| Grok Imagine Video 1.5 | `pxai_xai_grok_imagine_1_5_video` | 30 AI / с |
-| SeeDance 2.0 Mini | `catalog_bytedance_seedance_2_0_mini` | 60 AI / с |
-| SeeDance 2.0 Fast | `catalog_bytedance_seedance_2_0_fast` | 70 AI / с |
-| Kling 3.0 Omni | `kling_3_omni` | 80 AI / с |
-| FLUX 3 Video | `pxai_black_forest_labs_flux_3_video` | 150 AI / с |
-| Veo 3.1 Fast | `veo_fast` | 70 AI / запрос |
-| Grok Imagine Video | `grok_video` | 30 AI / с |
 
 ## Снятые варианты
 
