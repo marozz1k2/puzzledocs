@@ -10,6 +10,41 @@ const catalog = new Set(modelKeys(prices));
 const tracker = new Set();
 const removed = /(?:^|[^a-z])(?:kling|topaz|hailuo|image_upscale|minimax_hailuo|hollywood_video|seedance 2\.0 pro|veo 3\.1 quality|seedream 5\.0 lite|gemini 3\.1 pro|claude sonnet 5|deepseek v4 (?:pro|flash)|grok build 0\.1)(?![a-z0-9])/i;
 if (!catalog.size || catalog.size !== modelKeys(prices).length) errors.push('Каталог пуст или содержит повторяющиеся ключи');
+const names = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+const nameOf = cell => cell.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+  .replace(/[*`]/g, '').replace(/(?<!\d)[.:-]+/g, ' ').replace(/\s+/g, ' ').trim();
+const compareNames = (a, b) => names.compare(nameOf(a), nameOf(b));
+
+function checkModelTables(markdown, label) {
+  const text = markdown.replace(/\r/g, '');
+  let previous = '';
+  for (const match of text.matchAll(/^\|.*(?:\n\|.*)+/gm)) {
+    const [header, , ...rows] = match[0].split('\n');
+    const reference = header.includes('Модель или задача');
+    if (!reference && !/^\|\s*Модель\s*\|/.test(header)) continue;
+    const column = reference ? 2 : 1;
+    const labels = rows.map(row => row.split('|')[column]?.trim() || '');
+    if (!reference) previous = '';
+    for (const model of labels) {
+      if (!model || compareNames(previous, model) > 0) {
+        errors.push(label + ' — нарушен алфавитный порядок рядом с ' + model);
+      }
+      previous = model;
+    }
+    if (!reference && !header.includes('Базовая цена') && rows.length < 8) continue;
+    const before = text.slice(0, match.index);
+    const start = before.lastIndexOf('<details>');
+    const block = before.slice(start);
+    const summary = block.match(/<summary>([^<]+)<\/summary>/)?.[1];
+    if (start < 0 || !summary || block.includes('</details>') ||
+        !text.slice(match.index).split('<details>')[0].includes('</details>')) {
+      errors.push(label + ' — таблица моделей должна сворачиваться');
+    } else if (Number(summary.match(/\d+/)?.[0]) !== rows.length) {
+      errors.push(label + ' — неверное число строк в заголовке ' + summary);
+    }
+  }
+}
+
 let checked = 0;
 for (const summary of ['SUMMARY.md', 'content/SUMMARY.md']) {
   const path = resolve(root, summary);
@@ -24,6 +59,7 @@ for (const summary of ['SUMMARY.md', 'content/SUMMARY.md']) {
       continue;
     }
     const markdown = readFileSync(target, 'utf8').replace(/^\uFEFF/, '');
+    checkModelTables(markdown, label);
     const body = markdown.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '')
       .replace(/^#{1,6}\s+.*$/gm, '').trim();
     if (markdown.includes('\0')) errors.push(`${label}: неверная кодировка`);

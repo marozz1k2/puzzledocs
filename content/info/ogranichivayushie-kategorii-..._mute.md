@@ -65,6 +65,9 @@
 
 Ниже приведены основные настройки на 19 декабря 2026 года. Если вашей модели нет в таблице, проверьте её настройки в плагине.
 
+<details>
+<summary>Модели C–M · 17 категорий</summary>
+
 | Категория ограничения | Модель или задача |
 | --- | --- |
 | `claude_4_5_haiku_mute` | Claude 4.5 Haiku |
@@ -72,23 +75,33 @@
 | `flux_2_flex_mute` | FLUX.2 Flex |
 | `flux_2_max_mute` | FLUX.2 Max |
 | `flux_2_pro_mute` | FLUX.2 Pro |
+| `video_studio_mute` | FLUX 3 Video, FLUX 3 Video Draft, Grok Imagine Video 1.5, Grok Imagine Video 1.5 Fast, HappyHorse 1.0 Image to Video, HappyHorse 1.0 Reference to Video, HappyHorse 1.0 Text to Video, HappyHorse 1.0 Video Edit, HappyHorse 1.1 Image to Video, HappyHorse 1.1 Reference to Video, HappyHorse 1.1 Text to Video, Omni Flash Video, Veo 3.1 Lite, Wan 3.0 Video |
 | `gemini_2_5_flash_mute` | Gemini 2.5 Flash Lite |
 | `gemini_2_5_pro_mute` | Gemini 2.5 Pro |
 | `gemini_3_flash_mute` | Gemini 3.5 Flash |
-| `gpt_5_mute` | GPT Последняя версия |
-| `gpt_audio_mute` | Voxtral Mini Transcribe |
 | `gpt_free_mute` | GPT-5.4 Nano (free) |
 | `gpt_image_mute` | GPT Image 2.6 |
+| `gpt_5_mute` | GPT Последняя версия |
 | `grok_4_mute` | Grok 4.3 |
+| `vision_mute` | Grok 4.3 Vision |
 | `grok_video_mute` | Grok Imagine Video |
 | `midjourney_mute` | Midjourney |
 | `midjourney_video_mute` | Midjourney Video |
+
+</details>
+
+<details>
+<summary>Модели N–W · 6 категорий</summary>
+
+| Категория ограничения | Модель или задача |
+| --- | --- |
 | `nano_banana_mute` | Nano Banana 2 |
 | `nano_banana_pro_mute` | Nano Banana Pro |
 | `suno_mute` | Suno |
 | `veo_fast_mute` | Veo 3.1 Fast |
-| `video_studio_mute` | FLUX 3 Video, FLUX 3 Video Draft, Grok Imagine Video 1.5, Grok Imagine Video 1.5 Fast, HappyHorse 1.0 Image to Video, HappyHorse 1.0 Reference to Video, HappyHorse 1.0 Text to Video, HappyHorse 1.0 Video Edit, HappyHorse 1.1 Image to Video, HappyHorse 1.1 Reference to Video, HappyHorse 1.1 Text to Video, Omni Flash Video, Veo 3.1 Lite, Wan 3.0 Video |
-| `vision_mute` | Grok 4.3 Vision |
+| `gpt_audio_mute` | Voxtral Mini Transcribe |
 | `web_search_mute` | Web Search |
+
+</details>
 
 Для другой модели проверьте назначенную ей категорию в настройках; не создавайте имя по догадке. Удаление категории не включает отключённую модель и не отменяет ограничения тарифа.

@@ -4,17 +4,22 @@
 
 ## Быстрый выбор
 
-| Задача | Ключ `model` | Базовая цена |
+<details>
+<summary>9 моделей · ключи и цены</summary>
+
+| Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
-| Бесплатный диалог | `gpt_free` | 0 AI |
-| [GPT Последняя версия](tekstovye-modeli/) | `gpt_last` | 50 AI |
-| [GPT Image 2.6](foto/gpt-image-2.5.md) | `gpt_image` | 80 AI |
-| [Midjourney](foto/midjourney.md) | `midjourney` | 40 AI |
 | Gemini 4 Neon | `gemini_4_neon` | 23 AI |
-| Nano Banana 3 | `nano_banana_3` | 80 AI |
+| GPT-5.4 Nano (free) | `gpt_free` | 0 AI |
+| [GPT Image 2.6](foto/gpt-image-2.5.md) | `gpt_image` | 80 AI |
+| [GPT Последняя версия](tekstovye-modeli/) | `gpt_last` | 50 AI |
 | HappyWan | `happywan` | 43 AI / с |
-| Suno Video | `suno_video` | 50 AI / с |
+| [Midjourney](foto/midjourney.md) | `midjourney` | 40 AI |
+| Nano Banana 3 | `nano_banana_3` | 80 AI |
 | Suno Speech | `suno_speech` | 30 AI |
+| Suno Video | `suno_video` | 50 AI / с |
+
+</details>
 
 Для фото задайте пропорции отдельным полем `aspect_ratio`, например `9:16`.
 

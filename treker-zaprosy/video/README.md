@@ -42,37 +42,46 @@
 
 Каждый параметр укажите в отдельном поле PuzzleBot.
 
+<details>
+<summary>Примеры настроек видеомоделей</summary>
+
+| Задача | Поля запроса |
+| --- | --- |
+| FLUX 3.1 Video | `model` = `flux_3_1_video`, `duration` от 5 до 20 секунд, `resolution` = `720p`. Для портретного ролика передайте `aspect_ratio` = `9:16`. |
+| Grok Imagine Video 1.5 Lite | `model` = `grok_imagine_1_5_lite`. Для `aspect_ratio` выберите `16:9`, `9:16`, `1:1`, `2:3` или `3:2`. Можно приложить один первый кадр. |
+| HappyWan | Укажите `model` = `happywan`, `duration` от 4 до 45 секунд и `resolution`, например `720p`. Для референсов используйте отдельные ссылки `audio_url` и `video_url`. |
+| Omni 1.1 Flash | `model` = `omni_1_1_flash`, `duration` = `6`, `resolution` = `720p` или `1080p`. Используйте `aspect_ratio` = `16:9` или `9:16`. Допустимы текст без фото, один кадр или три изображения. |
+| Omni 1.2 Flash | `model` = `omni_1_2_flash`, длительность 3–15 секунд. Формат `16:9` или `9:16`. Для `resolution` можно выбрать `360p`, `720p`, `1080p` или `4K`. |
+| Seedance JM | Например, `model` = `seedance_2_5_jm`, `duration` = `5`, `aspect_ratio` = `16:9`. Для референсов нужны общедоступные ссылки. |
+
+**Suno Video**
+
 | Задача | Поля запроса |
 | --- | --- |
 | Вертикальный клип Suno Video | `model` = `suno_video`, `duration` = `5`, `resolution` = `480p`, `aspect_ratio` = `9:16`. В `prompt` опишите сцену. Длительность от 5 до 15 секунд, разрешение 480p или 720p. Пять секунд стоят 250 AI по базовой ставке. |
 | Исходные кадры для Suno Video | В поле `images` укажите ссылки через запятую. Выберите `mode` = `frame` для первого кадра или пары начального и конечного кадров. Для образцов внешнего вида выберите `mode` = `reference` и передайте до девяти изображений. |
 | Клип к песне или продолжение | Для песни добавьте `song_id`. Для продолжения ролика передайте вместе `job_id` и `creation_id` исходного результата. |
-| HappyWan | Укажите `model` = `happywan`, `duration` от 4 до 45 секунд и `resolution`, например `720p`. Для референсов используйте отдельные ссылки `audio_url` и `video_url`. |
-| Omni 1.1 Flash | `model` = `omni_1_1_flash`, `duration` = `6`, `resolution` = `720p` или `1080p`. Используйте `aspect_ratio` = `16:9` или `9:16`. Допустимы текст без фото, один кадр или три изображения. |
-| Omni 1.2 Flash | `model` = `omni_1_2_flash`, длительность 3–15 секунд. Формат `16:9` или `9:16`. Для `resolution` можно выбрать `360p`, `720p`, `1080p` или `4K`. |
-| Grok Imagine Video 1.5 Lite | `model` = `grok_imagine_1_5_lite`. Для `aspect_ratio` выберите `16:9`, `9:16`, `1:1`, `2:3` или `3:2`. Можно приложить один первый кадр. |
-| FLUX 3.1 Video | `model` = `flux_3_1_video`, `duration` от 5 до 20 секунд, `resolution` = `720p`. Для портретного ролика передайте `aspect_ratio` = `9:16`. |
-| Seedance JM | Например, `model` = `seedance_2_5_jm`, `duration` = `5`, `aspect_ratio` = `16:9`. Для референсов нужны общедоступные ссылки. |
+
+</details>
 
 В AI Студии откройте «Видеостудия», выберите модель и нажмите «Настройки видео». В HappyWan и Seedance поле «Ссылка на видео» соответствует `video_url`, а в Suno Video «Режим» соответствует `mode`.
 
-Подробнее о [Veo 3.1 Fast](veo-3.1-fast.md), [Grok Imagine Video](grok-imagine-video.md) и [Midjourney Video](midjourney-video.md).
+Подробнее о [Grok Imagine Video](grok-imagine-video.md), [Midjourney Video](midjourney-video.md) и [Veo 3.1 Fast](veo-3.1-fast.md).
 
 ## Ключи и базовые цены
 
 В поле `model` укажите ключ из таблицы. Список сверён 19 декабря 2026 года.
 
+<details>
+<summary>35 моделей · ключи и цены</summary>
+
 | Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
-| Grok Imagine Video | `grok_video` | 30 AI / с |
-| Veo 3.1 Fast | `veo_fast` | 70 AI / запрос |
 | FLUX 3 Video | `pxai_black_forest_labs_flux_3_video` | 150 AI / с |
-| SeeDance 2.0 Fast | `catalog_bytedance_seedance_2_0_fast` | 70 AI / с |
-| SeeDance 2.0 Mini | `catalog_bytedance_seedance_2_0_mini` | 60 AI / с |
-| Grok Imagine Video 1.5 | `pxai_xai_grok_imagine_1_5_video` | 30 AI / с |
-| Midjourney Video | `midjourney_video` | 28 AI / с |
 | FLUX 3 Video Draft | `pxai_black_forest_labs_flux_3_video_draft` | 50 AI / с |
 | FLUX 3.1 Video | `flux_3_1_video` | 36 AI / с |
+| Grok Imagine Video | `grok_video` | 30 AI / с |
+| Grok Imagine Video 1.5 | `pxai_xai_grok_imagine_1_5_video` | 30 AI / с |
 | Grok Imagine Video 1.5 Fast | `pxai_xai_grok_imagine_video_1_5_fast` | 20 AI / с |
 | Grok Imagine Video 1.5 Lite | `grok_imagine_1_5_lite` | 20 AI / с |
 | HappyHorse 1.0 Image to Video | `pxai_alibaba_happyhorse_1_0_i2v` | 60 AI / с |
@@ -86,16 +95,22 @@
 | HappyWan JM | `happywan_jm` | 28 AI / с |
 | HappyWan Prime | `happywan_prime` | 50 AI / с |
 | HappyWan Prime JM | `happywan_prime_jm` | 46 AI / с |
+| Midjourney Video | `midjourney_video` | 28 AI / с |
 | Omni 1.1 Flash | `omni_1_1_flash` | 150 AI / запрос |
 | Omni 1.2 Flash | `omni_1_2_flash` | 25 AI / с |
 | Omni Flash Video | `pxai_google_omni_flash` | 40 AI / с |
 | Seedance 2.0 | `seedance_2_0` | 50 AI / с |
+| SeeDance 2.0 Fast | `catalog_bytedance_seedance_2_0_fast` | 70 AI / с |
 | Seedance 2.0 JM | `seedance_2_0_jm` | 26 AI / с |
+| SeeDance 2.0 Mini | `catalog_bytedance_seedance_2_0_mini` | 60 AI / с |
 | Seedance 2.5 Flash | `seedance_2_5_flash` | 50 AI / с |
 | Seedance 2.5 Flash JM | `seedance_2_5_flash_jm` | 35 AI / с |
 | Seedance 2.5 JM | `seedance_2_5_jm` | 39 AI / с |
 | Seedance 2.6 Flash JM | `seedance_2_6_flash_jm` | 20 AI / с |
 | Seedance 2.6 JM | `seedance_2_6_jm` | 38 AI / с |
 | Suno Video | `suno_video` | 50 AI / с |
+| Veo 3.1 Fast | `veo_fast` | 70 AI / запрос |
 | Veo 3.1 Lite | `pxai_google_veo_3_1_lite` | 35 AI / запрос |
 | Wan 3.0 Video | `pxai_alibaba_wan_3_0_video` | 60 AI / с |
+
+</details>

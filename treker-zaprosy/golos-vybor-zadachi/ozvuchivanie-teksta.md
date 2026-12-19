@@ -49,6 +49,9 @@
 
 Для SeedAudio 1.5 и 1.5 JM в поле `speaker_id` укажите номер голоса цифрами. Для образца голоса или видео используйте `audio_url` или `video_url`. Для Suno Speech в `tags` можно описать манеру речи. Сам текст укажите в `prompt`.
 
+<details>
+<summary>5 моделей · ключи и цены</summary>
+
 | Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
 | Fish Audio S2.1 Pro | `pxai_fish_s21_pro_free_tts` | 2 AI / 3000 символов |
@@ -56,6 +59,8 @@
 | SeedAudio 1.5 | `seed_audio_1_5` | 228 AI / 3000 символов |
 | SeedAudio 1.5 JM | `seed_audio_1_5_jm` | 189 AI / 3000 символов |
 | Suno Speech | `suno_speech` | 30 AI / запрос |
+
+</details>
 
 ### Ответ
 
