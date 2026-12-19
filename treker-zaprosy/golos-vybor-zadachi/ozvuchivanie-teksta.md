@@ -45,17 +45,15 @@
 
 ### Модели озвучки
 
-Базовые цены на 17 декабря 2026 года. Для озвучивания нужна действующая подписка. Выберите голос и модель в плагине. При `model=global` и `type=voice` менять запрос при смене модели не нужно. Текст из 3001 символа оплачивается как два блока.
+Для SeedAudio 1.5 и 1.5 JM в поле `speaker_id` укажите номер голоса цифрами. Для образца голоса или видео используйте `audio_url` или `video_url`. Для Suno Speech в `tags` можно описать манеру речи. Сам текст укажите в `prompt`.
 
-| Модель | AI за 3000 символов |
-| --- | ---: |
-| Fish Audio S2.1 Pro | 2 |
-| HeyGen Voice Turbo | 6 |
-| Eleven v4 Turbo | 36 |
-| Eleven v4 | 72 |
-| ElevenLabs Text to Dialogue | 146 |
-| ElevenLabs Text to Speech | 146 |
-| ElevenLabs Multilingual V2 | 146 |
+| Модель | Ключ `model` | Базовая цена |
+| --- | --- | ---: |
+| Fish Audio S2.1 Pro | `pxai_fish_s21_pro_free_tts` | 2 AI / 3000 символов |
+| HeyGen Voice Turbo | `pxai_heygen_voice_turbo` | 6 AI / 3000 символов |
+| SeedAudio 1.5 | `seed_audio_1_5` | 228 AI / 3000 символов |
+| SeedAudio 1.5 JM | `seed_audio_1_5_jm` | 189 AI / 3000 символов |
+| Suno Speech | `suno_speech` | 30 AI / запрос |
 
 ### Ответ
 

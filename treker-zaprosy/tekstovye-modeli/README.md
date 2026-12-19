@@ -56,68 +56,50 @@
 
 ## Основные модели
 
-Базовые цены сверены 17 декабря 2026 года. В поле `model` скопируйте только ключ.
+Базовая цена текстового запроса не превышает 50 AI. В поле `model` укажите ключ из таблицы.
 
-| Ключ `model` | Модель | AI за запрос |
+| Модель | Ключ `model` | Базовая цена |
 | --- | --- | ---: |
-| `gpt_last` | GPT Последняя версия | 50 |
-| `gpt_free` | GPT-5.4 Nano (бесплатная) | 0 |
-| `claude_4_5_haiku` | Claude 4.5 Haiku | 25 |
-| `deepseek` | DeepSeek V3.2 | 5 |
-| `gemini_3_flash` | Gemini 3.5 Flash | 50 |
-| `gemini_3_pro` | Gemini 3.1 Pro | 60 |
-| `grok_4` | Grok 4.3 | 15 |
-| `web_search` | Web Search | 30 |
-| `vision` | Grok 4.3 Vision | 20 |
-
-## Дополнительные текстовые модели
-
-| Ключ `model` | Модель | AI за запрос |
-| --- | --- | ---: |
-| `google_gemma_4_31b_it_free` | Google Gemma 4 31B | 1 |
-| `qwen_qwen3_7_flash` | Qwen: Qwen3.7 Flash | 2 |
-| `gemini_2_5_flash` | Gemini 2.5 Flash Lite | 5 |
-| `pxai_xai_grok_4_20_0309_non_reasoning` | Grok 4.20 Non-Reasoning | 5 |
-| `pxai_xai_grok_4_20_0309_reasoning` | Grok 4.20 Reasoning | 5 |
-| `pxai_xai_grok_4_20_multi_agent_0309` | Grok 4.20 Multi-Agent | 5 |
-| `cognitivecomputations_dolphin_mistral_24b_venice_edition` | Venice: Uncensored | 6 |
-| `deepseek_deepseek_chat` | DeepSeek: DeepSeek V3 | 8 |
-| `catalog_cursor_composer_2_5` | Composer 2.5 | 10 |
-| `google_gemini_2_5_flash` | Google: Gemini 2.5 Flash | 10 |
-| `catalog_anthropic_claude_haiku_4_5` | Claude Haiku 4.5 | 15 |
-| `deepseek_deepseek_v4_flash` | DeepSeek: DeepSeek V4 Flash | 15 |
-| `pxai_anthropic_claude_haiku_5_5` | Claude Haiku 5.5 | 15 |
-| `pxai_deepseek_deepseek_flash` | DeepSeek V4.1 Flash | 15 |
-| `google_gemini_3_1_flash_lite` | Google: Gemini 3.1 Flash Lite | 20 |
-| `google_gemini_3_1_flash_lite_preview` | Google: Gemini 3.1 Flash Lite Preview | 20 |
-| `aion_labs_aion_2_0` | AionLabs: Aion-2.0 | 21 |
-| `catalog_cursor_composer_2_5_fast` | Composer 2.5 Fast | 25 |
-| `pxai_google_gemini_3_8_flash` | Gemini 3.8 Flash | 25 |
-| `x_ai_grok_build_0_1` | xAI: Grok Build 0.1 | 26 |
-| `deepseek_deepseek_v4_pro` | DeepSeek: DeepSeek V4 Pro | 30 |
-| `google_gemini_3_flash_preview` | Google: Gemini 3 Flash Preview | 30 |
-| `openai_o3_mini` | OpenAI: o3 Mini | 35 |
-| `anthropic_claude_sonnet_5` | Anthropic: Claude Sonnet 5 | 40 |
-| `pxai_xai_grok_4_7` | Grok 4.7 | 40 |
-| `catalog_anthropic_claude_sonnet_4_6` | Claude Sonnet 4.6 | 45 |
-| `x_ai_grok_4_5` | xAI: Grok 4.5 | 45 |
-| `gemini_2_5_pro` | Gemini 2.5 Pro | 50 |
-| `pxai_anthropic_claude_opus_5_5` | Claude Opus 5.5 | 55 |
-| `pxai_anthropic_claude_sonnet_5_5` | Claude Sonnet 5.5 | 55 |
-| `catalog_anthropic_claude_opus_4_6` | Claude Opus 4.6 | 75 |
-| `catalog_anthropic_claude_opus_4_7` | Claude Opus 4.7 | 75 |
-| `catalog_anthropic_claude_opus_4_8` | Claude Opus 4.8 | 75 |
-| `moonshotai_kimi_k3` | MoonshotAI: Kimi K3 | 100 |
-| `pxai_anthropic_claude_fable_5_1` | Claude Fable 5.1 | 120 |
-
-Через `model=global` и `type=text` можно также выбрать в настройках бота следующие модели.
-
-| Модель | AI за запрос |
-| --- | ---: |
-| Body Builder (beta) | 1 |
-| Gemini 3.6 Flash | 25 |
-| Gemini 3.7 Flash | 25 |
-| Grok 4.6 | 55 |
+| AionLabs: Aion-2.0 | `aion_labs_aion_2_0` | 21 AI / запрос |
+| Anthropic: Claude Sonnet 5 | `anthropic_claude_sonnet_5` | 40 AI / запрос |
+| Body Builder (beta) | `pxai_bodybuilder` | 1 AI / запрос |
+| Claude 4.5 Haiku | `claude_4_5_haiku` | 25 AI / запрос |
+| Claude Haiku 4.5 | `catalog_anthropic_claude_haiku_4_5` | 15 AI / запрос |
+| Claude Haiku 5.5 | `pxai_anthropic_claude_haiku_5_5` | 15 AI / запрос |
+| Claude Sonnet 4.6 | `catalog_anthropic_claude_sonnet_4_6` | 45 AI / запрос |
+| DeepSeek V3.2 | `deepseek` | 5 AI / запрос |
+| DeepSeek: DeepSeek V3 | `deepseek_deepseek_chat` | 8 AI / запрос |
+| DeepSeek: DeepSeek V4 Flash | `deepseek_deepseek_v4_flash` | 15 AI / запрос |
+| DeepSeek: DeepSeek V4 Pro | `deepseek_deepseek_v4_pro` | 30 AI / запрос |
+| Gemini 2.5 Flash Lite | `gemini_2_5_flash` | 5 AI / запрос |
+| Gemini 2.5 Pro | `gemini_2_5_pro` | 50 AI / запрос |
+| Gemini 3.5 Flash | `gemini_3_flash` | 50 AI / запрос |
+| Gemini 3.6 Flash | `pxai_google_gemini_3_6_flash` | 25 AI / запрос |
+| Gemini 3.7 Flash | `pxai_google_gemini_3_7_flash` | 25 AI / запрос |
+| Gemini 3.8 Flash | `pxai_google_gemini_3_8_flash` | 25 AI / запрос |
+| Gemini 4 Argon | `gemini_4_argon` | 30 AI / запрос |
+| Gemini 4 Carbon | `gemini_4_carbon` | 30 AI / запрос |
+| Gemini 4 Hydrogen | `gemini_4_hydrogen` | 12 AI / запрос |
+| Gemini 4 Neon | `gemini_4_neon` | 23 AI / запрос |
+| Google: Gemini 2.5 Flash | `google_gemini_2_5_flash` | 10 AI / запрос |
+| Google: Gemini 3 Flash Preview | `google_gemini_3_flash_preview` | 30 AI / запрос |
+| Google: Gemini 3.1 Flash Lite | `google_gemini_3_1_flash_lite` | 20 AI / запрос |
+| Google: Gemini 3.1 Flash Lite Preview | `google_gemini_3_1_flash_lite_preview` | 20 AI / запрос |
+| Google: Gemma 4 31B (free) | `google_gemma_4_31b_it_free` | 1 AI / запрос |
+| GPT Последняя версия | `gpt_last` | 50 AI / запрос |
+| GPT-5.4 Nano (free) | `gpt_free` | 0 AI / запрос |
+| Grok 4 Fast | `grok_4_fast` | 7 AI / запрос |
+| Grok 4.1 Fast | `grok_4_1_fast` | 7 AI / запрос |
+| Grok 4.1 Fast Reasoning | `grok_4_1_fast_reasoning` | 7 AI / запрос |
+| Grok 4.3 | `grok_4` | 15 AI / запрос |
+| Grok 4.3 Vision | `vision` | 20 AI / запрос |
+| Grok 4.7 | `pxai_xai_grok_4_7` | 40 AI / запрос |
+| OpenAI: o3 Mini | `openai_o3_mini` | 35 AI / запрос |
+| Qwen: Qwen3.7 Flash | `qwen_qwen3_7_flash` | 2 AI / запрос |
+| Venice: Uncensored | `cognitivecomputations_dolphin_mistral_24b_venice_edition` | 6 AI / запрос |
+| Web Search | `web_search` | 30 AI / запрос |
+| xAI: Grok 4.5 | `x_ai_grok_4_5` | 45 AI / запрос |
+| xAI: Grok Build 0.1 | `x_ai_grok_build_0_1` | 26 AI / запрос |
 
 ## Ответ
 
