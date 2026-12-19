@@ -23,10 +23,8 @@
 | Web Search | `web_search` | 30 AI / запрос | 6,00 ₽ |
 | Claude 4.5 Haiku | `claude_4_5_haiku` | 25 AI / запрос | 5,00 ₽ |
 | Gemini 2.5 Flash Lite | `gemini_2_5_flash` | 5 AI / запрос | 1,00 ₽ |
-| Anthropic: Claude Sonnet 5 | `anthropic_claude_sonnet_5` | 40 AI / запрос | 8,00 ₽ |
 | Body Builder (beta) | `pxai_bodybuilder` | 1 AI / запрос | 0,20 ₽ |
 | Google: Gemma 4 31B (free) | `google_gemma_4_31b_it_free` | 1 AI / запрос | 0,20 ₽ |
-| DeepSeek: DeepSeek V4 Flash | `deepseek_deepseek_v4_flash` | 15 AI / запрос | 3,00 ₽ |
 | xAI: Grok 4.5 | `x_ai_grok_4_5` | 45 AI / запрос | 9,00 ₽ |
 | Google: Gemini 2.5 Flash | `google_gemini_2_5_flash` | 10 AI / запрос | 2,00 ₽ |
 | Gemini 2.5 Pro | `gemini_2_5_pro` | 50 AI / запрос | 10,00 ₽ |
@@ -37,7 +35,6 @@
 | Claude Haiku 5.5 | `pxai_anthropic_claude_haiku_5_5` | 15 AI / запрос | 3,00 ₽ |
 | Claude Sonnet 4.6 | `catalog_anthropic_claude_sonnet_4_6` | 45 AI / запрос | 9,00 ₽ |
 | DeepSeek: DeepSeek V3 | `deepseek_deepseek_chat` | 8 AI / запрос | 1,60 ₽ |
-| DeepSeek: DeepSeek V4 Pro | `deepseek_deepseek_v4_pro` | 30 AI / запрос | 6,00 ₽ |
 | Gemini 3.6 Flash | `pxai_google_gemini_3_6_flash` | 25 AI / запрос | 5,00 ₽ |
 | Gemini 3.7 Flash | `pxai_google_gemini_3_7_flash` | 25 AI / запрос | 5,00 ₽ |
 | Gemini 4 Argon | `gemini_4_argon` | 30 AI / запрос | 6,00 ₽ |
@@ -52,7 +49,6 @@
 | Grok 4.1 Fast Reasoning | `grok_4_1_fast_reasoning` | 7 AI / запрос | 1,40 ₽ |
 | Grok 4.7 | `pxai_xai_grok_4_7` | 40 AI / запрос | 8,00 ₽ |
 | OpenAI: o3 Mini | `openai_o3_mini` | 35 AI / запрос | 7,00 ₽ |
-| xAI: Grok Build 0.1 | `x_ai_grok_build_0_1` | 26 AI / запрос | 5,20 ₽ |
 
 ## Изображения
 
@@ -91,11 +87,9 @@
 | Grok Imagine Video | `grok_video` | 30 AI / с | 6,00 ₽ |
 | Veo 3.1 Fast | `veo_fast` | 70 AI / запрос | 14,00 ₽ |
 | FLUX 3 Video | `pxai_black_forest_labs_flux_3_video` | 150 AI / с | 30,00 ₽ |
-| Kling 3.0 Omni | `kling_3_omni` | 80 AI / с | 16,00 ₽ |
 | SeeDance 2.0 Fast | `catalog_bytedance_seedance_2_0_fast` | 70 AI / с | 14,00 ₽ |
 | SeeDance 2.0 Mini | `catalog_bytedance_seedance_2_0_mini` | 60 AI / с | 12,00 ₽ |
 | Grok Imagine Video 1.5 | `pxai_xai_grok_imagine_1_5_video` | 30 AI / с | 6,00 ₽ |
-| Kling 2.6 | `kling_2_6` | 80 AI / с | 16,00 ₽ |
 | Midjourney Video | `midjourney_video` | 28 AI / с | 5,60 ₽ |
 | FLUX 3 Video Draft | `pxai_black_forest_labs_flux_3_video_draft` | 50 AI / с | 10,00 ₽ |
 | FLUX 3.1 Video | `flux_3_1_video` | 36 AI / с | 7,20 ₽ |
@@ -112,10 +106,6 @@
 | HappyWan JM | `happywan_jm` | 28 AI / с | 5,60 ₽ |
 | HappyWan Prime | `happywan_prime` | 50 AI / с | 10,00 ₽ |
 | HappyWan Prime JM | `happywan_prime_jm` | 46 AI / с | 9,20 ₽ |
-| Kling 2.5 Turbo | `kling_2_5` | 80 AI / с | 16,00 ₽ |
-| Kling 2.6 Motion Control | `kling_2_6_motion_control` | 60 AI / с | 12,00 ₽ |
-| Kling 3.0 Omni Edit | `kling_3_omni_edit` | 80 AI / с | 16,00 ₽ |
-| Kling O1 | `kling_omni` | 80 AI / с | 16,00 ₽ |
 | Omni 1.1 Flash | `omni_1_1_flash` | 150 AI / запрос | 30,00 ₽ |
 | Omni 1.2 Flash | `omni_1_2_flash` | 25 AI / с | 5,00 ₽ |
 | Omni Flash Video | `pxai_google_omni_flash` | 40 AI / с | 8,00 ₽ |

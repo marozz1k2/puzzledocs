@@ -34,7 +34,7 @@
 
 ### Синтез речи (Text-to-Speech)
 
-Позволяет боту озвучивать текстовые ответы. В каталоге озвучки доступны **Gemini 3.1 Flash TTS** (по умолчанию), **ElevenLabs Multilingual V2**, **ElevenLabs Text to Speech**, а также Gemini 2.5 Flash TTS и 2.5 Pro TTS. Выбранная здесь модель озвучивает и ответы по кнопке «Озвучить 🎙» под сообщением бота.
+Для чтения ответов вслух выберите модель в разделе «Озвучка». Доступны Fish Audio S2.1 Pro, HeyGen Voice Turbo, SeedAudio 1.5, SeedAudio 1.5 JM и Suno Speech. [Параметры озвучки](https://docs.pxsto.re/tracker/treker-zaprosy/golos-vybor-zadachi/ozvuchivanie-teksta).
 
 При нажатии «Открыть» у модели доступны её настройки: голос, язык и формат аудио. Набор голосов и параметров зависит от выбранной модели.
 

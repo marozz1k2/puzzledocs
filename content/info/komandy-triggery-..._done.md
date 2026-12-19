@@ -17,7 +17,6 @@
 
 | Команда | Модель или задача |
 | --- | --- |
-| `anthropic_claude_sonnet_5_done` | Anthropic: Claude Sonnet 5 |
 | `catalog_anthropic_claude_haiku_4_5_done` | Claude Haiku 4.5 |
 | `catalog_anthropic_claude_sonnet_4_6_done` | Claude Sonnet 4.6 |
 | `catalog_black_forest_labs_flux_2_klein_4b_done` | Flux.2 Klein 4B |
@@ -26,15 +25,11 @@
 | `catalog_bytedance_seedance_2_0_mini_done` | SeeDance 2.0 Mini |
 | `catalog_bytedance_seedream_5_0_pro_done` | Seedream 5 Pro |
 | `catalog_google_nano_banana_2_lite_done` | Nano Banana 2 Lite |
-| `catalog_google_nano_banana_done` | Nano Banana |
 | `claude_4_5_haiku_done` | Claude 4.5 Haiku |
 | `cognitivecomputations_dolphin_mistral_24b_venice_edition_done` | Venice: Uncensored |
 | `deepgram_nova_3_done` | Deepgram: Nova-3 |
 | `deepseek_deepseek_chat_done` | DeepSeek: DeepSeek V3 |
-| `deepseek_deepseek_v4_flash_done` | DeepSeek: DeepSeek V4 Flash |
-| `deepseek_deepseek_v4_pro_done` | DeepSeek: DeepSeek V4 Pro |
 | `deepseek_done` | DeepSeek V3.2 |
-| `flowmusic_done` | FlowMusic |
 | `flux_2_flex_done` | FLUX.2 Flex |
 | `flux_2_max_done` | FLUX.2 Max |
 | `flux_2_pro_done` | FLUX.2 Pro |
@@ -67,12 +62,6 @@
 | `happywan_jm_done` | HappyWan JM |
 | `happywan_prime_done` | HappyWan Prime |
 | `happywan_prime_jm_done` | HappyWan Prime JM |
-| `kling_2_5_done` | Kling 2.5 Turbo |
-| `kling_2_6_done` | Kling 2.6 |
-| `kling_2_6_motion_control_done` | Kling 2.6 Motion Control |
-| `kling_3_omni_done` | Kling 3.0 Omni |
-| `kling_3_omni_edit_done` | Kling 3.0 Omni Edit |
-| `kling_omni_done` | Kling O1 |
 | `midjourney_done` | Midjourney |
 | `midjourney_video_done` | Midjourney Video |
 | `mistralai_voxtral_mini_transcribe_done` | Mistral: Voxtral Mini Transcribe |
@@ -92,7 +81,6 @@
 | `openai_whisper_1_done` | OpenAI: Whisper 1 |
 | `openai_whisper_large_v3_done` | OpenAI: Whisper Large V3 |
 | `openai_whisper_large_v3_turbo_done` | OpenAI: Whisper Large V3 Turbo |
-| `producer_done` | Producer (Google Lyria 3) |
 | `pxai_anthropic_claude_haiku_5_5_done` | Claude Haiku 5.5 |
 | `pxai_google_gemini_3_8_flash_done` | Gemini 3.8 Flash |
 | `pxai_google_nano_banana_2_1_done` | Nano Banana 2.1 |
@@ -112,10 +100,9 @@
 | `suno_speech_done` | Suno Speech |
 | `suno_video_done` | Suno Video |
 | `veo_fast_done` | Veo 3.1 Fast |
-| `video_studio_done` | HappyHorse 1.0 Image to Video, HappyHorse 1.0 Reference to Video, HappyHorse 1.0 Text to Video, HappyHorse 1.0 Video Edit, HappyHorse 1.1 Image to Video, HappyHorse 1.1 Reference to Video, HappyHorse 1.1 Text to Video, Wan 3.0 Video, FLUX 3 Video, FLUX 3 Video Draft, Omni Flash Video, Veo 3.1 Lite, Grok Imagine Video 1.5, Grok Imagine Video 1.5 Fast |
+| `video_studio_done` | FLUX 3 Video, FLUX 3 Video Draft, Grok Imagine Video 1.5, Grok Imagine Video 1.5 Fast, HappyHorse 1.0 Image to Video, HappyHorse 1.0 Reference to Video, HappyHorse 1.0 Text to Video, HappyHorse 1.0 Video Edit, HappyHorse 1.1 Image to Video, HappyHorse 1.1 Reference to Video, HappyHorse 1.1 Text to Video, Omni Flash Video, Veo 3.1 Lite, Wan 3.0 Video |
 | `vision_done` | Grok 4.3 Vision |
 | `voice_studio_done` | Fish Audio S2.1 Pro, HeyGen Voice Turbo |
 | `web_search_done` | Web Search |
 | `x_ai_grok_4_5_done` | xAI: Grok 4.5 |
-| `x_ai_grok_build_0_1_done` | xAI: Grok Build 0.1 |
 | `x_ai_grok_stt_1_0_done` | xAI: Grok STT 1.0 |
