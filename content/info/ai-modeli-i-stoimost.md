@@ -62,7 +62,7 @@
 | --- | --- | ---: | ---: |
 | FLUX 3.1 Image | `flux_3_1` | 84 AI / запрос | 16,80 ₽ |
 | Nano Banana 2 Lite | `catalog_google_nano_banana_2_lite` | 40 AI / запрос | 8,00 ₽ |
-| Nano Banana 3 | `nano_banana_3` | 40 AI / запрос | 8,00 ₽ |
+| Nano Banana 3 | `nano_banana_3` | 80 AI / запрос | 16,00 ₽ |
 | NovelAI 4.5 Curated | `novelai_4_5_curated` | 40 AI / запрос | 8,00 ₽ |
 | NovelAI 4.5 Full | `novelai_4_5_full` | 40 AI / запрос | 8,00 ₽ |
 | NovelAI 5 Curated | `novelai_5_curated` | 40 AI / запрос | 8,00 ₽ |

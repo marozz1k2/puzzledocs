@@ -11,7 +11,7 @@
 | [GPT Image 2.6](foto/gpt-image-2.5.md) | `gpt_image` | 80 AI |
 | [Midjourney](foto/midjourney.md) | `midjourney` | 40 AI |
 | Gemini 4 Neon | `gemini_4_neon` | 23 AI |
-| Nano Banana 3 | `nano_banana_3` | 40 AI |
+| Nano Banana 3 | `nano_banana_3` | 80 AI |
 | HappyWan | `happywan` | 43 AI / с |
 | Suno Video | `suno_video` | 50 AI / с |
 | Suno Speech | `suno_speech` | 30 AI |
