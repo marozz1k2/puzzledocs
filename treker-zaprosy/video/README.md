@@ -45,6 +45,7 @@
 | Задача | Поля запроса |
 | --- | --- |
 | Вертикальный клип Suno Video | `model` = `suno_video`, `duration` = `5`, `resolution` = `480p`, `aspect_ratio` = `9:16`. В `prompt` опишите сцену. Длительность от 5 до 15 секунд, разрешение 480p или 720p. Пять секунд стоят 250 AI по базовой ставке. |
+| Исходные кадры для Suno Video | В поле `images` укажите ссылки через запятую. Выберите `mode` = `frame` для первого кадра или пары начального и конечного кадров. Для образцов внешнего вида выберите `mode` = `reference` и передайте до девяти изображений. |
 | Клип к песне или продолжение | Для песни добавьте `song_id`. Для продолжения ролика передайте вместе `job_id` и `creation_id` исходного результата. |
 | HappyWan | Укажите `model` = `happywan`, `duration` от 4 до 45 секунд и `resolution`, например `720p`. Для референсов используйте отдельные ссылки `audio_url` и `video_url`. |
 | Omni 1.1 Flash | `model` = `omni_1_1_flash`, `duration` = `6`, `resolution` = `720p` или `1080p`. Используйте `aspect_ratio` = `16:9` или `9:16`. Допустимы текст без фото, один кадр или три изображения. |
@@ -52,6 +53,8 @@
 | Grok Imagine Video 1.5 Lite | `model` = `grok_imagine_1_5_lite`. Для `aspect_ratio` выберите `16:9`, `9:16`, `1:1`, `2:3` или `3:2`. Можно приложить один первый кадр. |
 | FLUX 3.1 Video | `model` = `flux_3_1_video`, `duration` от 5 до 20 секунд, `resolution` = `720p`. Для портретного ролика передайте `aspect_ratio` = `9:16`. |
 | Seedance JM | Например, `model` = `seedance_2_5_jm`, `duration` = `5`, `aspect_ratio` = `16:9`. Для референсов нужны общедоступные ссылки. |
+
+В AI Студии откройте «Видеостудия», выберите модель и нажмите «Настройки видео». В HappyWan и Seedance поле «Ссылка на видео» соответствует `video_url`, а в Suno Video «Режим» соответствует `mode`.
 
 Подробнее о [Veo 3.1 Fast](veo-3.1-fast.md), [Grok Imagine Video](grok-imagine-video.md) и [Midjourney Video](midjourney-video.md).
 
