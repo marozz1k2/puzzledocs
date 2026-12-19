@@ -34,7 +34,6 @@
 | `deepseek_deepseek_v4_flash_done` | DeepSeek: DeepSeek V4 Flash |
 | `deepseek_deepseek_v4_pro_done` | DeepSeek: DeepSeek V4 Pro |
 | `deepseek_done` | DeepSeek V3.2 |
-| `face_swap_done` | SwapFace |
 | `flowmusic_done` | FlowMusic |
 | `flux_2_flex_done` | FLUX.2 Flex |
 | `flux_2_max_done` | FLUX.2 Max |

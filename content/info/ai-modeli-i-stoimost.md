@@ -68,7 +68,6 @@
 | NovelAI 5 Curated | `novelai_5_curated` | 40 AI / запрос | 8,00 ₽ |
 | NovelAI 5 Full | `novelai_5_full` | 40 AI / запрос | 8,00 ₽ |
 | Seedream 5 Flash | `seedream_5_flash` | 9 AI / запрос | 1,80 ₽ |
-| SwapFace | `face_swap` | 10 AI / запрос | 2,00 ₽ |
 | Nano Banana | `catalog_google_nano_banana` | 40 AI / запрос | 8,00 ₽ |
 | Seedream 5 Pro | `catalog_bytedance_seedream_5_0_pro` | 60 AI / запрос | 12,00 ₽ |
 | FLUX.2 Max | `flux_2_max` | 50 AI / запрос | 10,00 ₽ |
